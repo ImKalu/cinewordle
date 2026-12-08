@@ -1,0 +1,58 @@
+# cat=film
+JULES ET JIM|3|1962|Drame · France|François Truffaut|Jeanne Moreau y chante « Le Tourbillon ».
+LE MÉPRIS|3|1963|Drame · France|Jean-Luc Godard|Brigitte Bardot et Michel Piccoli, avec Fritz Lang dans son propre rôle.
+LA GRANDE ILLUSION|3|1937|Drame de guerre · France|Jean Renoir|Jean Gabin et Erich von Stroheim dans un camp de prisonniers de 14-18.
+LA RÈGLE DU JEU|3|1939|Comédie dramatique · France|Jean Renoir|Mal reçu à sa sortie, il est aujourd'hui tenu pour l'un des plus grands films de l'histoire.
+LES ENFANTS DU PARADIS|3|1945|Drame · France|Marcel Carné|Tourné sous l'Occupation, avec Arletty dans le rôle de Garance.
+LE QUAI DES BRUMES|3|1938|Drame · France|Marcel Carné|« T'as d'beaux yeux, tu sais » : Jean Gabin à Michèle Morgan.
+LA BELLE ET LA BÊTE|3|1946|Fantastique · France|Jean Cocteau|Jean Marais y incarne la Bête.
+METROPOLIS|3|1927|Science-fiction · Allemagne|Fritz Lang|Des scènes perdues ont été retrouvées en Argentine en 2008.
+NOSFERATU|3|1922|Horreur · Allemagne|F. W. Murnau|Adaptation non autorisée du Dracula de Bram Stoker.
+LE GUÉPARD|3|1963|Drame historique · Italie|Luchino Visconti|Palme d'or 1963, avec Burt Lancaster, Alain Delon et Claudia Cardinale.
+AMOUR|3|2012|Drame · France|Michael Haneke|Palme d'or 2012, avec Jean-Louis Trintignant et Emmanuelle Riva.
+TITANE|3|2021|Drame fantastique · France|Julia Ducournau|Palme d'or 2021 : Julia Ducournau est la deuxième femme à la recevoir.
+LA MARCHE DE L'EMPEREUR|3|2005|Documentaire · France|Luc Jacquet|Oscar du meilleur film documentaire.
+JEUX INTERDITS|3|1952|Drame · France|René Clément|Lion d'or à Venise ; sa mélodie à la guitare est restée célèbre.
+LE SAMOURAÏ|3|1967|Policier · France|Jean-Pierre Melville|Alain Delon y joue Jef Costello, tueur à gages solitaire.
+HIROSHIMA MON AMOUR|3|1959|Drame · France|Alain Resnais|Le scénario est signé Marguerite Duras.
+CLÉO DE 5 À 7|3|1962|Drame · France|Agnès Varda|Le film suit son héroïne presque en temps réel dans Paris.
+LA NUIT AMÉRICAINE|3|1973|Comédie dramatique · France|François Truffaut|Oscar du meilleur film étranger ; le titre désigne un procédé pour filmer la nuit en plein jour.
+LE DERNIER MÉTRO|3|1980|Drame · France|François Truffaut|Il a remporté 10 Césars, un record partagé avec Cyrano de Bergerac.
+DELICATESSEN|3|1991|Comédie noire · France|Jean-Pierre Jeunet et Marc Caro|César du meilleur premier film.
+37°2 LE MATIN|3|1986|Drame · France|Jean-Jacques Beineix|Béatrice Dalle y fait des débuts fracassants.
+MON ONCLE|3|1958|Comédie · France|Jacques Tati|Oscar du meilleur film étranger.
+BELLE DE JOUR|3|1967|Drame · France|Luis Buñuel|Lion d'or à Venise, avec Catherine Deneuve.
+AU REVOIR LES ENFANTS|3|1987|Drame · France|Louis Malle|Lion d'or à Venise, inspiré de l'enfance de Louis Malle.
+RASHOMON|3|1950|Drame · Japon|Akira Kurosawa|Lion d'or à Venise ; un même crime raconté selon plusieurs points de vue.
+IN THE MOOD FOR LOVE|3|2000|Drame romantique · Hong Kong|Wong Kar-wai|Tony Leung a reçu le prix d'interprétation à Cannes.
+LE VOLEUR DE BICYCLETTE|3|1948|Drame · Italie|Vittorio De Sica|Chef-d'œuvre du néoréalisme italien.
+LE SEPTIÈME SCEAU|3|1957|Drame · Suède|Ingmar Bergman|Un chevalier y joue une partie d'échecs contre la Mort.
+LE CUIRASSÉ POTEMKINE|3|1925|Drame historique · URSS|Sergueï Eisenstein|Célèbre pour la scène du landau dans l'escalier d'Odessa.
+TOUT SUR MA MÈRE|3|1999|Drame · Espagne|Pedro Almodóvar|Prix de la mise en scène à Cannes et Oscar du meilleur film étranger.
+LE LABYRINTHE DE PAN|3|2006|Fantastique · Mexique|Guillermo del Toro|Il a remporté trois Oscars, dont celui de la photographie.
+OLD BOY|3|2003|Thriller · Corée du Sud|Park Chan-wook|Grand Prix au Festival de Cannes 2004.
+MOONLIGHT|3|2016|Drame · États-Unis|Barry Jenkins|Oscar du meilleur film 2017.
+DRIVE|3|2011|Thriller · États-Unis|Nicolas Winding Refn|Prix de la mise en scène au Festival de Cannes 2011.
+NOMADLAND|3|2020|Drame · États-Unis|Chloé Zhao|Lion d'or à Venise et Oscar du meilleur film.
+PERSEPOLIS|3|2007|Animation · France|Marjane Satrapi et Vincent Paronnaud|Prix du jury au Festival de Cannes 2007.
+120 BATTEMENTS PAR MINUTE|3|2017|Drame · France|Robin Campillo|Grand Prix à Cannes et César du meilleur film.
+LE BALLON ROUGE|4|1956|Court métrage · France|Albert Lamorisse|Seul court métrage à avoir reçu l'Oscar du meilleur scénario original.
+LES YEUX SANS VISAGE|4|1960|Horreur · France|Georges Franju|Édith Scob y porte un masque blanc devenu iconique.
+LA JETÉE|4|1962|Court métrage · France|Chris Marker|Raconté presque entièrement en photos fixes, il a inspiré L'Armée des 12 singes.
+UN CHIEN ANDALOU|4|1929|Court métrage surréaliste · France|Luis Buñuel|Coécrit avec Salvador Dalí, il est célèbre pour sa scène de l'œil tranché.
+L'ATALANTE|4|1934|Drame · France|Jean Vigo|Unique long métrage de Jean Vigo, mort à 29 ans.
+PICKPOCKET|4|1959|Drame · France|Robert Bresson|Interprété par des acteurs non professionnels, que Bresson appelait ses « modèles ».
+LA MAMAN ET LA PUTAIN|4|1973|Drame · France|Jean Eustache|Un film de plus de trois heures et demie, Grand Prix spécial du jury à Cannes.
+VOYAGE À TOKYO|4|1953|Drame · Japon|Yasujirō Ozu|Célèbre pour ses plans fixes filmés à hauteur de tatami.
+STALKER|4|1979|Science-fiction · URSS|Andreï Tarkovski|Trois hommes s'aventurent dans une mystérieuse « Zone ».
+LE ROI ET L'OISEAU|4|1980|Animation · France|Paul Grimault|Écrit avec Jacques Prévert, il a demandé plus de trente ans de travail.
+LA PLANÈTE SAUVAGE|4|1973|Animation · France|René Laloux|Dessiné par Roland Topor, il a reçu un prix spécial du jury à Cannes.
+HOLY MOTORS|4|2012|Drame fantastique · France|Leos Carax|Denis Lavant y change d'identité au fil d'une étrange journée.
+LES AMANTS DU PONT-NEUF|4|1991|Drame romantique · France|Leos Carax|Le pont parisien a été entièrement reconstruit en décor dans le Sud de la France.
+BEAU TRAVAIL|4|1999|Drame · France|Claire Denis|Inspiré de Billy Budd d'Herman Melville, chez des légionnaires à Djibouti.
+SANS TOIT NI LOI|4|1985|Drame · France|Agnès Varda|Lion d'or à Venise ; Sandrine Bonnaire y joue une vagabonde.
+À NOS AMOURS|4|1983|Drame · France|Maurice Pialat|Révélation de Sandrine Bonnaire, César du meilleur espoir.
+SOUS LE SOLEIL DE SATAN|4|1987|Drame · France|Maurice Pialat|Palme d'or 1987, accueillie par des sifflets.
+MA NUIT CHEZ MAUD|4|1969|Drame · France|Éric Rohmer|Jean-Louis Trintignant y débat de Pascal toute une nuit.
+HÔTEL DU NORD|4|1938|Drame · France|Marcel Carné|« Atmosphère, atmosphère ! Est-ce que j'ai une gueule d'atmosphère ? »
+CASQUE D'OR|4|1952|Drame · France|Jacques Becker|Simone Signoret y incarne Marie, dite « Casque d'or ».

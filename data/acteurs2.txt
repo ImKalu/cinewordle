@@ -1,0 +1,94 @@
+# cat=acteur
+LINO VENTURA|2|1963|Acteur italien|Les Tontons flingueurs|Ancien lutteur professionnel devenu star du cinéma français.
+YVES MONTAND|2|1953|Acteur et chanteur français|Le Salaire de la peur|Né en Italie, il a partagé la vie de Simone Signoret.
+PHILIPPE NOIRET|2|1988|Acteur français|Cinema Paradiso|César du meilleur acteur pour Le Vieux Fusil.
+PIERRE RICHARD|2|1981|Acteur français|La Chèvre|Duo culte avec Gérard Depardieu chez Francis Veber.
+JEAN-PIERRE BACRI|2|2000|Acteur et scénariste français|Le Goût des autres|Il écrivait ses films avec Agnès Jaoui.
+GÉRARD JUGNOT|2|2004|Acteur français|Les Choristes|Membre de la troupe du Splendid, il joue Bernard dans Les Bronzés.
+MICHEL BLANC|2|1978|Acteur français|Les Bronzés|Prix d'interprétation à Cannes pour Tenue de soirée.
+THIERRY LHERMITTE|2|1998|Acteur français|Le Dîner de cons|Il est membre de la troupe du Splendid.
+JACQUES VILLERET|2|1998|Acteur français|Le Dîner de cons|César du meilleur acteur pour son rôle de François Pignon.
+VINCENT CASSEL|2|1995|Acteur français|La Haine|César du meilleur acteur pour Mesrine.
+ROMAIN DURIS|2|2002|Acteur français|L'Auberge espagnole|Il a été révélé par Cédric Klapisch.
+GUILLAUME CANET|2|2000|Acteur et réalisateur français|La Plage|Il a réalisé Ne le dis à personne et Les Petits Mouchoirs.
+FABRICE LUCHINI|2|2015|Acteur français|L'Hermine|Prix d'interprétation à Venise pour L'Hermine.
+DANIEL AUTEUIL|2|1986|Acteur français|Jean de Florette|César du meilleur acteur pour son rôle d'Ugolin.
+ALAIN CHABAT|2|1994|Acteur et réalisateur français|La Cité de la peur|Ancien des Nuls, il a réalisé Mission Cléopâtre.
+FRANÇOIS CLUZET|2|2011|Acteur français|Intouchables|Il joue Philippe, le riche tétraplégique d'Intouchables.
+BENOÎT POELVOORDE|2|1992|Acteur belge|C'est arrivé près de chez vous|Révélé par un faux documentaire sur un tueur en série.
+GEORGE CLOONEY|2|2001|Acteur américain|Ocean's Eleven|Il a été révélé par la série Urgences.
+RUSSELL CROWE|2|2000|Acteur néo-zélandais|Gladiator|Oscar du meilleur acteur pour Gladiator.
+ROBERT DOWNEY JR.|2|2008|Acteur américain|Iron Man|Oscar du meilleur second rôle pour Oppenheimer.
+BILL MURRAY|2|2003|Acteur américain|Lost in Translation|Ancien du Saturday Night Live, fidèle de Wes Anderson.
+GARY OLDMAN|2|2017|Acteur britannique|Les Heures sombres|Oscar pour son interprétation de Winston Churchill.
+SHAH RUKH KHAN|2|1995|Acteur indien|Dilwale Dulhania Le Jayenge|Surnommé le « roi de Bollywood ».
+MATTHEW MCCONAUGHEY|2|2013|Acteur américain|Dallas Buyers Club|Oscar du meilleur acteur pour Dallas Buyers Club.
+RAMI MALEK|2|2018|Acteur américain|Bohemian Rhapsody|Oscar pour son interprétation de Freddie Mercury.
+COLIN FIRTH|2|2010|Acteur britannique|Le Discours d'un roi|Oscar pour son rôle du roi George VI.
+BENEDICT CUMBERBATCH|2|2014|Acteur britannique|Imitation Game|Il a incarné Sherlock Holmes dans la série de la BBC.
+CHADWICK BOSEMAN|2|2018|Acteur américain|Black Panther|Mort en 2020 à 43 ans, il incarnait T'Challa.
+IAN MCKELLEN|2|2001|Acteur britannique|Le Seigneur des anneaux|Il a incarné Gandalf et Magneto.
+VIGGO MORTENSEN|2|2001|Acteur américano-danois|Le Seigneur des anneaux|Il a grandi en partie en Argentine et parle espagnol.
+ROBERT REDFORD|2|1973|Acteur et réalisateur américain|L'Arnaque|Il a fondé le festival de Sundance.
+MICHEL GALABRU|2|1964|Acteur français|Le Gendarme de Saint-Tropez|César du meilleur acteur pour Le Juge et l'Assassin.
+MADS MIKKELSEN|3|2012|Acteur danois|La Chasse|Prix d'interprétation à Cannes pour La Chasse.
+TOSHIRO MIFUNE|3|1954|Acteur japonais|Les Sept Samouraïs|Acteur fétiche d'Akira Kurosawa, avec qui il a tourné seize films.
+MARCELLO MASTROIANNI|3|1960|Acteur italien|La Dolce Vita|Acteur fétiche de Fellini, notamment dans Huit et demi.
+TONY LEUNG|3|2000|Acteur hongkongais|In the Mood for Love|Prix d'interprétation à Cannes en 2000.
+SONG KANG-HO|3|2019|Acteur sud-coréen|Parasite|Prix d'interprétation à Cannes pour Les Bonnes Étoiles.
+BÉLA LUGOSI|3|1931|Acteur hongrois naturalisé américain|Dracula|Il a été enterré avec sa cape de Dracula.
+BORIS KARLOFF|3|1931|Acteur britannique|Frankenstein|De son vrai nom William Henry Pratt.
+BUSTER KEATON|3|1926|Acteur et réalisateur américain|Le Mécano de la « General »|Surnommé « l'homme qui ne rit jamais ».
+FRED ASTAIRE|3|1935|Acteur et danseur américain|Le Danseur du dessus|Il a formé un duo mythique avec Ginger Rogers.
+GREGORY PECK|3|1962|Acteur américain|Du silence et des ombres|Oscar pour son rôle de l'avocat Atticus Finch.
+SIDNEY POITIER|3|1963|Acteur américain|Le Lys des champs|Premier acteur noir à remporter l'Oscar du meilleur acteur.
+MICHEL SIMON|3|1932|Acteur suisse|Boudu sauvé des eaux|Né à Genève, il a fait l'essentiel de sa carrière en France.
+MICHEL PICCOLI|3|1963|Acteur français|Le Mépris|Il a tourné avec Godard, Buñuel, Sautet et Ferreri.
+JEAN ROCHEFORT|3|1972|Acteur français|Le Grand Blond avec une chaussure noire|Célèbre pour sa moustache et sa passion des chevaux.
+JEAN-LOUIS TRINTIGNANT|3|1966|Acteur français|Un homme et une femme|Il a tourné Amour de Michael Haneke à plus de 80 ans.
+PATRICK DEWAERE|3|1974|Acteur français|Les Valseuses|Il a tourné avec Bertrand Blier, Alain Corneau et Claude Sautet.
+MATHIEU AMALRIC|3|2007|Acteur et réalisateur français|Le Scaphandre et le Papillon|Il a été un méchant de James Bond dans Quantum of Solace.
+TAHAR RAHIM|3|2009|Acteur français|Un prophète|César du meilleur acteur et du meilleur espoir pour le même rôle.
+GÉRARD PHILIPE|3|1952|Acteur français|Fanfan la Tulipe|Mort à 36 ans, il a été inhumé dans son costume du Cid.
+JEAN MARAIS|3|1946|Acteur français|La Belle et la Bête|Acteur fétiche de Jean Cocteau.
+MICHEL SERRAULT|3|1978|Acteur français|La Cage aux folles|Il a remporté trois Césars du meilleur acteur.
+PIERRE NINEY|3|2014|Acteur français|Yves Saint Laurent|Il a incarné Le Comte de Monte-Cristo en 2024.
+VINCENT LINDON|3|2015|Acteur français|La Loi du marché|Prix d'interprétation à Cannes pour La Loi du marché.
+JEAN-PIERRE LÉAUD|3|1959|Acteur français|Les 400 Coups|Il a incarné Antoine Doinel pendant vingt ans chez Truffaut.
+JEAN-HUGUES ANGLADE|3|1986|Acteur français|37°2 le matin|Il a été révélé par Patrice Chéreau dans L'Homme blessé.
+CHOW YUN-FAT|3|1986|Acteur hongkongais|Le Syndicat du crime|Star des films d'action de John Woo.
+OMAR SHARIF|3|1962|Acteur égyptien|Lawrence d'Arabie|Il était aussi un joueur de bridge de niveau international.
+ROSCHDY ZEM|3|2006|Acteur et réalisateur français|Indigènes|Prix d'interprétation collectif à Cannes pour Indigènes.
+JEFF BRIDGES|3|1998|Acteur américain|The Big Lebowski|Oscar du meilleur acteur pour Crazy Heart.
+DANIEL DAY-LEWIS|3|2012|Acteur britannique|Lincoln|Seul acteur à avoir reçu trois Oscars du meilleur acteur.
+PETER SELLERS|3|1963|Acteur britannique|La Panthère rose|Il a incarné l'inspecteur Clouseau.
+ALEC GUINNESS|3|1957|Acteur britannique|Le Pont de la rivière Kwaï|Il a incarné Obi-Wan Kenobi dans La Guerre des étoiles.
+SEAN PENN|3|2003|Acteur américain|Mystic River|Deux Oscars, pour Mystic River et Harvey Milk.
+PHILIP SEYMOUR HOFFMAN|3|2005|Acteur américain|Truman Capote|Oscar du meilleur acteur pour Truman Capote.
+BENICIO DEL TORO|3|2000|Acteur portoricain|Traffic|Oscar pour Traffic et prix d'interprétation à Cannes pour Che.
+WILLEM DAFOE|3|1986|Acteur américain|Platoon|Il a incarné le Bouffon vert dans Spider-Man.
+ADAM DRIVER|3|2019|Acteur américain|Marriage Story|Il a incarné Kylo Ren dans la saga Star Wars.
+JACK LEMMON|3|1960|Acteur américain|La Garçonnière|Il se travestit aux côtés de Tony Curtis dans Certains l'aiment chaud.
+GENE HACKMAN|3|1971|Acteur américain|French Connection|Oscar pour son rôle du policier Popeye Doyle.
+YUL BRYNNER|3|1956|Acteur américain né en Russie|Le Roi et moi|Oscar pour Le Roi et moi ; son crâne rasé est devenu sa signature.
+PETER O'TOOLE|3|1962|Acteur britannico-irlandais|Lawrence d'Arabie|Nommé huit fois à l'Oscar sans le gagner, il a reçu un Oscar d'honneur.
+BERNARD BLIER|3|1963|Acteur français|Les Tontons flingueurs|Père du réalisateur Bertrand Blier.
+LAMBERT WILSON|3|2010|Acteur français|Des hommes et des dieux|Il joue le Mérovingien dans Matrix Reloaded.
+ANDRÉ DUSSOLLIER|3|1997|Acteur français|On connaît la chanson|Il est le narrateur du Fabuleux Destin d'Amélie Poulain.
+RAIMU|3|1938|Acteur français|La Femme du boulanger|Interprète de César dans la trilogie marseillaise de Pagnol.
+BENOÎT MAGIMEL|3|2001|Acteur français|La Pianiste|Prix d'interprétation à Cannes pour La Pianiste.
+KLAUS KINSKI|4|1972|Acteur allemand|Aguirre, la colère de Dieu|Ses relations orageuses avec Werner Herzog sont légendaires.
+PETER LORRE|4|1931|Acteur d'origine austro-hongroise|M le Maudit|Il a ensuite fait carrière à Hollywood (Casablanca, Le Faucon maltais).
+DENIS LAVANT|4|1991|Acteur français|Les Amants du Pont-Neuf|Acteur fétiche de Leos Carax.
+AMITABH BACHCHAN|4|1975|Acteur indien|Sholay|Légende de Bollywood surnommée « Big B ».
+GAEL GARCÍA BERNAL|4|2004|Acteur mexicain|Carnets de voyage|Il y incarne le jeune Ernesto « Che » Guevara.
+LAURENCE OLIVIER|4|1948|Acteur britannique|Hamlet|Oscar du meilleur acteur pour un Hamlet qu'il a lui-même réalisé.
+MAX VON SYDOW|4|1957|Acteur suédois|Le Septième Sceau|Il y joue aux échecs contre la Mort ; on l'a aussi vu dans L'Exorciste.
+RUTGER HAUER|4|1982|Acteur néerlandais|Blade Runner|Il a réécrit une partie du monologue des « larmes dans la pluie ».
+JEAN-PIERRE MARIELLE|4|1991|Acteur français|Tous les matins du monde|Il y incarne le violiste Monsieur de Sainte-Colombe.
+LOUIS JOUVET|4|1937|Acteur français|Drôle de drame|« Bizarre, bizarre… » : sa réplique avec Michel Simon est restée culte.
+CHARLES VANEL|4|1953|Acteur français|Le Salaire de la peur|Prix d'interprétation à Cannes pour Le Salaire de la peur.
+JEAN-LOUIS BARRAULT|4|1945|Acteur français|Les Enfants du paradis|Il y incarne le mime Baptiste Deburau.
+SWANN ARLAUD|4|2017|Acteur français|Petit paysan|César du meilleur acteur pour Petit paysan.
+REDA KATEB|4|2017|Acteur français|Django|César du meilleur second rôle pour Hippocrate.
+OLIVIER GOURMET|4|2002|Acteur belge|Le Fils|Prix d'interprétation à Cannes pour Le Fils des frères Dardenne.

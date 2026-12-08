@@ -1,0 +1,71 @@
+# cat=acteur
+# NOM|niveau|année du film associé|nationalité|film associé|anecdote
+BRAD PITT|1|1999|Acteur américain|Fight Club|Oscar du meilleur second rôle pour Once Upon a Time… in Hollywood.
+TOM CRUISE|1|1986|Acteur américain|Top Gun|Il réalise lui-même la plupart de ses cascades dans la saga Mission impossible.
+TOM HANKS|1|1994|Acteur américain|Forrest Gump|Deux Oscars consécutifs, pour Philadelphia puis Forrest Gump.
+JOHNNY DEPP|1|1990|Acteur américain|Edward aux mains d'argent|Il a incarné Jack Sparrow dans Pirates des Caraïbes.
+JEAN RENO|1|1994|Acteur français|Léon|Il incarne Godefroy de Montmirail dans Les Visiteurs.
+OMAR SY|1|2011|Acteur français|Intouchables|Premier acteur noir à remporter le César du meilleur acteur.
+DANY BOON|1|2008|Acteur et réalisateur français|Bienvenue chez les Ch'tis|Il est originaire d'Armentières, dans le Nord.
+ALAIN DELON|1|1967|Acteur français|Le Samouraï|Il a reçu une Palme d'honneur au Festival de Cannes en 2019.
+JEAN GABIN|1|1938|Acteur français|Le Quai des brumes|Il s'est engagé dans les Forces françaises libres pendant la Seconde Guerre mondiale.
+BOURVIL|1|1966|Acteur français|La Grande Vadrouille|Également chanteur : « La Tactique du gendarme », « Salade de fruits ».
+COLUCHE|1|1983|Humoriste et acteur français|Tchao Pantin|César du meilleur acteur pour Tchao Pantin ; fondateur des Restos du cœur.
+FERNANDEL|1|1952|Acteur français|Le Petit Monde de don Camillo|Marseillais, il était célèbre pour son sourire chevalin.
+JEAN DUJARDIN|1|2011|Acteur français|The Artist|Premier acteur français à remporter l'Oscar du meilleur acteur.
+LOUIS DE FUNÈS|1|1964|Acteur français|Le Gendarme de Saint-Tropez|Il a incarné six fois le gendarme Ludovic Cruchot.
+KEANU REEVES|1|1999|Acteur canadien|Matrix|Il est né à Beyrouth, au Liban.
+AL PACINO|1|1972|Acteur américain|Le Parrain|Oscar du meilleur acteur pour Le Temps d'un week-end.
+ROBERT DE NIRO|1|1976|Acteur américain|Taxi Driver|Deux Oscars : Le Parrain, 2e partie et Raging Bull.
+WILL SMITH|1|1997|Acteur américain|Men in Black|Il a débuté comme rappeur et star de la série Le Prince de Bel-Air.
+LEONARDO DICAPRIO|1|1997|Acteur américain|Titanic|Oscar du meilleur acteur pour The Revenant.
+JACKIE CHAN|1|1985|Acteur hongkongais|Police Story|Il exécute lui-même ses cascades, souvent montrées en bêtisier au générique.
+BRUCE LEE|1|1973|Acteur sino-américain|Opération Dragon|Mort à 32 ans, juste avant la sortie d'Opération Dragon.
+MATT DAMON|1|2002|Acteur américain|La Mémoire dans la peau|Oscar du meilleur scénario pour Will Hunting, coécrit avec Ben Affleck.
+ARNOLD SCHWARZENEGGER|1|1984|Acteur austro-américain|Terminator|Ancien Mister Univers, il a été gouverneur de Californie.
+SYLVESTER STALLONE|1|1976|Acteur américain|Rocky|Il a lui-même écrit le scénario de Rocky.
+BRUCE WILLIS|1|1988|Acteur américain|Piège de cristal|Né en Allemagne de l'Ouest, il a percé avec la série Clair de lune.
+HARRISON FORD|1|1981|Acteur américain|Les Aventuriers de l'arche perdue|Il était charpentier avant d'être révélé par La Guerre des étoiles.
+MORGAN FREEMAN|1|1994|Acteur américain|Les Évadés|Oscar du meilleur second rôle pour Million Dollar Baby.
+MARLON BRANDO|1|1972|Acteur américain|Le Parrain|Révélé par Un tramway nommé Désir, au théâtre puis au cinéma.
+CHARLIE CHAPLIN|1|1936|Acteur et réalisateur britannique|Les Temps modernes|Il est le créateur du personnage de Charlot.
+JAMES DEAN|1|1955|Acteur américain|La Fureur de vivre|Mort à 24 ans dans un accident de voiture, après trois grands rôles.
+ROBIN WILLIAMS|1|1989|Acteur américain|Le Cercle des poètes disparus|Oscar du meilleur second rôle pour Will Hunting.
+JIM CARREY|1|1994|Acteur canado-américain|The Mask|Roi de la grimace dans Ace Ventura et The Mask.
+SEAN CONNERY|1|1962|Acteur écossais|James Bond 007 contre Dr No|Premier interprète de James Bond au cinéma.
+KAD MERAD|1|2008|Acteur français|Bienvenue chez les Ch'tis|César du meilleur second rôle pour Je vais bien, ne t'en fais pas.
+JAMEL DEBBOUZE|1|2001|Acteur et humoriste français|Le Fabuleux Destin d'Amélie Poulain|Il incarne Numérobis dans Astérix et Obélix : Mission Cléopâtre.
+FRANCK DUBOSC|1|2006|Acteur et humoriste français|Camping|Il a réalisé Tout le monde debout.
+JEAN-PAUL BELMONDO|1|1960|Acteur français|À bout de souffle|Surnommé « Bébel », il réalisait lui-même ses cascades.
+CHRISTIAN CLAVIER|1|1993|Acteur français|Les Visiteurs|Il est membre de la troupe du Splendid.
+ROWAN ATKINSON|1|1997|Acteur britannique|Bean|Créateur du personnage presque muet de Mr. Bean.
+MICHAEL J. FOX|1|1985|Acteur canado-américain|Retour vers le futur|Il a créé une fondation pour la recherche sur la maladie de Parkinson.
+DANIEL RADCLIFFE|1|2001|Acteur britannique|Harry Potter à l'école des sorciers|Il a incarné Harry Potter dans les huit films de la saga.
+JEAN-CLAUDE VAN DAMME|1|1988|Acteur belge|Bloodsport|Surnommé « The Muscles from Brussels ».
+JOHN WAYNE|2|1939|Acteur américain|La Chevauchée fantastique|Oscar du meilleur acteur pour Cent dollars pour un shérif.
+HUMPHREY BOGART|2|1942|Acteur américain|Casablanca|Oscar du meilleur acteur pour L'Odyssée de l'African Queen.
+CARY GRANT|2|1959|Acteur britannico-américain|La Mort aux trousses|Né à Bristol sous le nom d'Archibald Leach.
+JAMES STEWART|2|1954|Acteur américain|Fenêtre sur cour|Il est George Bailey dans La vie est belle de Frank Capra.
+PAUL NEWMAN|2|1969|Acteur américain|Butch Cassidy et le Kid|Il a fondé une marque de sauces dont les bénéfices vont à des œuvres caritatives.
+STEVE MCQUEEN|2|1963|Acteur américain|La Grande Évasion|Surnommé « The King of Cool », il était passionné de course automobile.
+JACK NICHOLSON|2|1975|Acteur américain|Vol au-dessus d'un nid de coucou|Trois Oscars, un record partagé chez les acteurs.
+DUSTIN HOFFMAN|2|1967|Acteur américain|Le Lauréat|Oscars du meilleur acteur pour Kramer contre Kramer et Rain Man.
+EDDIE MURPHY|2|1984|Acteur américain|Le Flic de Beverly Hills|Révélé par l'émission Saturday Night Live.
+SAMUEL L. JACKSON|2|1994|Acteur américain|Pulp Fiction|L'un des acteurs les plus rentables de l'histoire du box-office.
+JOHN TRAVOLTA|2|1977|Acteur américain|La Fièvre du samedi soir|Son déhanché disco a marqué la fin des années 1970.
+HUGH GRANT|2|1994|Acteur britannique|Quatre mariages et un enterrement|Roi de la comédie romantique anglaise.
+DANIEL CRAIG|2|2006|Acteur britannique|Casino Royale|James Bond de Casino Royale à Mourir peut attendre.
+ANTHONY HOPKINS|2|1991|Acteur britannique|Le Silence des agneaux|Oscar du meilleur acteur à 83 ans pour The Father.
+JOAQUIN PHOENIX|2|2019|Acteur américain|Joker|Il est né à Porto Rico.
+CHRISTIAN BALE|2|2008|Acteur britannique|The Dark Knight|Célèbre pour ses transformations physiques extrêmes.
+HEATH LEDGER|2|2008|Acteur australien|The Dark Knight|Oscar posthume pour son rôle du Joker.
+RYAN GOSLING|2|2011|Acteur canadien|Drive|Il a incarné Ken dans Barbie.
+CILLIAN MURPHY|2|2023|Acteur irlandais|Oppenheimer|Il incarne Thomas Shelby dans la série Peaky Blinders.
+TIMOTHÉE CHALAMET|2|2021|Acteur franco-américain|Dune|Il est né à New York d'un père français.
+DENZEL WASHINGTON|2|2001|Acteur américain|Training Day|Oscar du meilleur acteur pour Training Day.
+JAVIER BARDEM|2|2007|Acteur espagnol|No Country for Old Men|Premier acteur espagnol récompensé d'un Oscar.
+ANTONIO BANDERAS|2|1998|Acteur espagnol|Le Masque de Zorro|Il a été révélé par Pedro Almodóvar.
+ROBERTO BENIGNI|2|1997|Acteur italien|La vie est belle|Il a fêté son Oscar en marchant sur les dossiers des fauteuils.
+GENE KELLY|2|1952|Acteur et danseur américain|Chantons sous la pluie|Il a tourné la célèbre scène sous la pluie avec de la fièvre.
+KIRK DOUGLAS|2|1960|Acteur américain|Spartacus|Père de Michael Douglas, il est mort à 103 ans.
+MICHAEL DOUGLAS|2|1987|Acteur américain|Wall Street|Oscar du meilleur acteur pour Wall Street.

@@ -1,0 +1,65 @@
+# cat=realisateur
+# NOM|niveau|année du film associé|nationalité|film associé|anecdote
+LUC BESSON|1|1988|Réalisateur français|Le Grand Bleu|Il a imaginé l'univers du Cinquième Élément quand il était adolescent.
+JAMES CAMERON|1|1997|Réalisateur canadien|Titanic|Il a plongé en solitaire au fond de la fosse des Mariannes en 2012.
+STEVEN SPIELBERG|1|1975|Réalisateur américain|Les Dents de la mer|Il est considéré comme l'inventeur du blockbuster estival.
+QUENTIN TARANTINO|1|1994|Réalisateur américain|Pulp Fiction|Il a travaillé dans un vidéoclub avant de devenir cinéaste.
+MARTIN SCORSESE|1|1976|Réalisateur américain|Taxi Driver|Oscar du meilleur réalisateur pour Les Infiltrés.
+TIM BURTON|1|1990|Réalisateur américain|Edward aux mains d'argent|Il a débuté comme animateur chez Disney.
+CHRISTOPHER NOLAN|1|2010|Réalisateur britannico-américain|Inception|Il privilégie la pellicule et les effets réels au numérique.
+RIDLEY SCOTT|1|1979|Réalisateur britannique|Alien|Il a aussi réalisé Blade Runner, Thelma et Louise et Gladiator.
+GEORGE LUCAS|1|1977|Réalisateur américain|La Guerre des étoiles|Créateur des sagas Star Wars et Indiana Jones.
+ALFRED HITCHCOCK|1|1960|Réalisateur britannique|Psychose|Maître du suspense, il apparaît brièvement dans la plupart de ses films.
+STANLEY KUBRICK|1|1968|Réalisateur américain|2001 : l'odyssée de l'espace|Installé en Angleterre, il était réputé pour multiplier les prises.
+FRANCIS FORD COPPOLA|1|1972|Réalisateur américain|Le Parrain|Deux Palmes d'or, pour Conversation secrète et Apocalypse Now.
+GÉRARD OURY|1|1966|Réalisateur français|La Grande Vadrouille|Il a d'abord été acteur avant de passer à la réalisation.
+JEAN-PIERRE JEUNET|1|2001|Réalisateur français|Le Fabuleux Destin d'Amélie Poulain|Il a aussi tourné Alien, la résurrection à Hollywood.
+FRANÇOIS TRUFFAUT|1|1959|Réalisateur français|Les 400 Coups|Il a d'abord été critique aux Cahiers du cinéma.
+CLINT EASTWOOD|1|1992|Réalisateur et acteur américain|Impitoyable|Oscar du meilleur réalisateur pour Impitoyable et Million Dollar Baby.
+HAYAO MIYAZAKI|1|2001|Réalisateur japonais|Le Voyage de Chihiro|Cofondateur du studio Ghibli.
+ORSON WELLES|1|1941|Réalisateur américain|Citizen Kane|Sa version radio de La Guerre des mondes a fait sensation en 1938.
+PETER JACKSON|1|2003|Réalisateur néo-zélandais|Le Seigneur des anneaux : Le Retour du roi|Le Retour du roi a remporté 11 Oscars.
+FRANCIS VEBER|2|1998|Réalisateur français|Le Dîner de cons|Il est le créateur du personnage de François Pignon.
+CÉDRIC KLAPISCH|2|2002|Réalisateur français|L'Auberge espagnole|Sa trilogie avec Romain Duris se poursuit avec Les Poupées russes et Casse-tête chinois.
+JACQUES AUDIARD|2|2009|Réalisateur français|Un prophète|Fils du dialoguiste Michel Audiard, il a reçu la Palme d'or pour Dheepan.
+JEAN-LUC GODARD|2|1960|Réalisateur franco-suisse|À bout de souffle|Figure majeure de la Nouvelle Vague, il a tourné jusqu'à plus de 85 ans.
+AGNÈS VARDA|2|1962|Réalisatrice française|Cléo de 5 à 7|Surnommée « la grand-mère de la Nouvelle Vague ».
+JACQUES TATI|2|1958|Réalisateur français|Mon oncle|Créateur et interprète de M. Hulot.
+JACQUES DEMY|2|1964|Réalisateur français|Les Parapluies de Cherbourg|Ses films en chanté sont mis en musique par Michel Legrand.
+MARCEL PAGNOL|2|1938|Écrivain et réalisateur français|La Femme du boulanger|Auteur de la trilogie marseillaise Marius, Fanny, César.
+CLAUDE LELOUCH|2|1966|Réalisateur français|Un homme et une femme|Palme d'or et Oscar du film étranger pour Un homme et une femme.
+PATRICE LECONTE|2|1978|Réalisateur français|Les Bronzés|Il a aussi réalisé Monsieur Hire et Ridicule.
+MICHEL HAZANAVICIUS|2|2011|Réalisateur français|The Artist|Oscar du meilleur réalisateur pour The Artist.
+MATHIEU KASSOVITZ|2|1995|Réalisateur et acteur français|La Haine|Il joue Nino dans Le Fabuleux Destin d'Amélie Poulain.
+JUSTINE TRIET|2|2023|Réalisatrice française|Anatomie d'une chute|Troisième femme à remporter la Palme d'or.
+GEORGES MÉLIÈS|2|1902|Réalisateur français|Le Voyage dans la Lune|Pionnier des effets spéciaux au cinéma.
+LOUIS LUMIÈRE|2|1895|Inventeur et réalisateur français|La Sortie de l'usine Lumière à Lyon|Avec son frère Auguste, il a inventé le Cinématographe.
+BILLY WILDER|2|1959|Réalisateur américain né en Autriche-Hongrie|Certains l'aiment chaud|Il a remporté trois Oscars en une soirée pour La Garçonnière.
+DAVID LYNCH|2|1986|Réalisateur américain|Blue Velvet|Il est le créateur de la série Twin Peaks.
+DAVID FINCHER|2|1999|Réalisateur américain|Fight Club|Il a débuté en réalisant des clips musicaux.
+SOFIA COPPOLA|2|2003|Réalisatrice américaine|Lost in Translation|Elle est la fille de Francis Ford Coppola.
+GRETA GERWIG|2|2023|Réalisatrice américaine|Barbie|Présidente du jury du Festival de Cannes 2024.
+WES ANDERSON|2|2014|Réalisateur américain|The Grand Budapest Hotel|Célèbre pour ses cadres symétriques et ses couleurs pastel.
+DENIS VILLENEUVE|2|2021|Réalisateur québécois|Dune|Il a aussi réalisé Premier Contact et Blade Runner 2049.
+DAMIEN CHAZELLE|2|2016|Réalisateur franco-américain|La La Land|Plus jeune lauréat de l'Oscar du meilleur réalisateur, à 32 ans.
+BONG JOON-HO|2|2019|Réalisateur sud-coréen|Parasite|Premier réalisateur coréen à remporter la Palme d'or.
+AKIRA KUROSAWA|2|1954|Réalisateur japonais|Les Sept Samouraïs|On le surnommait « l'Empereur » sur ses tournages.
+ANG LEE|2|2005|Réalisateur taïwanais|Le Secret de Brokeback Mountain|Deux Oscars du meilleur réalisateur.
+FEDERICO FELLINI|2|1960|Réalisateur italien|La Dolce Vita|Quatre de ses films ont remporté l'Oscar du film étranger.
+SERGIO LEONE|2|1966|Réalisateur italien|Le Bon, la Brute et le Truand|Père du « western spaghetti », avec Ennio Morricone à la musique.
+PEDRO ALMODÓVAR|2|1999|Réalisateur espagnol|Tout sur ma mère|Figure de la Movida madrilène.
+GUILLERMO DEL TORO|2|2006|Réalisateur mexicain|Le Labyrinthe de Pan|Oscar du meilleur film d'animation pour son Pinocchio.
+ALFONSO CUARÓN|2|2013|Réalisateur mexicain|Gravity|Il a aussi réalisé Harry Potter et le Prisonnier d'Azkaban.
+INGMAR BERGMAN|2|1957|Réalisateur suédois|Le Septième Sceau|Il a vécu et tourné sur l'île de Fårö.
+FRITZ LANG|2|1927|Réalisateur austro-allemand|Metropolis|Il a quitté l'Allemagne après l'arrivée des nazis au pouvoir.
+MILOŠ FORMAN|2|1975|Réalisateur tchèque|Vol au-dessus d'un nid de coucou|Deux Oscars du meilleur réalisateur, dont un pour Amadeus.
+DANNY BOYLE|2|1996|Réalisateur britannique|Trainspotting|Il a mis en scène la cérémonie d'ouverture des JO de Londres 2012.
+ROBERT ZEMECKIS|2|1985|Réalisateur américain|Retour vers le futur|Oscar du meilleur réalisateur pour Forrest Gump.
+JEAN-JACQUES ANNAUD|2|1986|Réalisateur français|Le Nom de la rose|Oscar du film étranger pour La Victoire en chantant.
+ALBERT DUPONTEL|2|2017|Réalisateur et acteur français|Au revoir là-haut|César de la meilleure réalisation pour Au revoir là-haut.
+JEAN-MARIE POIRÉ|2|1993|Réalisateur français|Les Visiteurs|Il a aussi réalisé Le père Noël est une ordure.
+CLAUDE ZIDI|2|1976|Réalisateur français|L'Aile ou la Cuisse|César du meilleur film et de la meilleure réalisation pour Les Ripoux.
+CLAUDE BERRI|2|1986|Réalisateur et producteur français|Jean de Florette|Il a aussi adapté Germinal d'Émile Zola.
+GEORGES LAUTNER|2|1963|Réalisateur français|Les Tontons flingueurs|Il a souvent travaillé avec Michel Audiard aux dialogues.
+PAUL VERHOEVEN|2|1987|Réalisateur néerlandais|RoboCop|Il a aussi réalisé Basic Instinct et Elle.
+BAZ LUHRMANN|2|2001|Réalisateur australien|Moulin Rouge|Il a aussi réalisé Gatsby le Magnifique et Elvis.

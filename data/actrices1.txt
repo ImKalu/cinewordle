@@ -1,0 +1,83 @@
+# cat=actrice
+# NOM|niveau|année du film associé|nationalité|film associé|anecdote
+MARILYN MONROE|1|1959|Actrice américaine|Certains l'aiment chaud|Elle a chanté « Happy Birthday, Mr. President » à John F. Kennedy en 1962.
+AUDREY HEPBURN|1|1961|Actrice britannique née en Belgique|Diamants sur canapé|Elle s'est consacrée à l'UNICEF à la fin de sa vie.
+BRIGITTE BARDOT|1|1956|Actrice française|Et Dieu… créa la femme|Elle a quitté le cinéma en 1973 pour se consacrer à la cause animale.
+CATHERINE DENEUVE|1|1964|Actrice française|Les Parapluies de Cherbourg|Elle a prêté ses traits au buste de Marianne en 1985.
+SOPHIE MARCEAU|1|1980|Actrice française|La Boum|Elle a été James Bond girl dans Le monde ne suffit pas.
+AUDREY TAUTOU|1|2001|Actrice française|Le Fabuleux Destin d'Amélie Poulain|Elle a incarné Coco Chanel dans Coco avant Chanel.
+MARION COTILLARD|1|2007|Actrice française|La Môme|Oscar de la meilleure actrice pour La Môme.
+JULIA ROBERTS|1|1990|Actrice américaine|Pretty Woman|Oscar de la meilleure actrice pour Erin Brockovich.
+MERYL STREEP|1|2006|Actrice américaine|Le diable s'habille en Prada|Elle détient le record de nominations aux Oscars pour une interprète.
+NICOLE KIDMAN|1|2001|Actrice australo-américaine|Moulin Rouge|Oscar pour The Hours, où elle incarne Virginia Woolf.
+ANGELINA JOLIE|1|2001|Actrice américaine|Lara Croft : Tomb Raider|Oscar du meilleur second rôle pour Une vie volée.
+SCARLETT JOHANSSON|1|2003|Actrice américaine|Lost in Translation|Elle incarne Black Widow dans l'univers Marvel.
+EMMA WATSON|1|2001|Actrice britannique|Harry Potter à l'école des sorciers|Elle a incarné Hermione Granger pendant dix ans.
+NATALIE PORTMAN|1|1994|Actrice américano-israélienne|Léon|Oscar de la meilleure actrice pour Black Swan.
+SHARON STONE|1|1992|Actrice américaine|Basic Instinct|Nommée à l'Oscar pour Casino de Martin Scorsese.
+JULIETTE BINOCHE|1|1996|Actrice française|Le Patient anglais|Récompensée à Cannes, Venise et Berlin, ainsi qu'aux Oscars.
+ROMY SCHNEIDER|1|1955|Actrice austro-allemande|Sissi|Deux Césars de la meilleure actrice.
+KATE WINSLET|1|1997|Actrice britannique|Titanic|Oscar de la meilleure actrice pour The Reader.
+EMMA STONE|1|2016|Actrice américaine|La La Land|Deux Oscars, pour La La Land et Pauvres Créatures.
+MARGOT ROBBIE|1|2023|Actrice australienne|Barbie|Elle a été révélée dans Le Loup de Wall Street.
+GRACE KELLY|1|1954|Actrice américaine|Fenêtre sur cour|Elle est devenue princesse de Monaco en 1956.
+SOPHIA LOREN|1|1960|Actrice italienne|La Ciociara|Premier Oscar d'interprétation pour un rôle en langue étrangère.
+JODIE FOSTER|1|1991|Actrice américaine|Le Silence des agneaux|Deux Oscars, pour Les Accusés et Le Silence des agneaux.
+HALLE BERRY|1|2001|Actrice américaine|À l'ombre de la haine|Première actrice noire oscarisée comme meilleure actrice.
+LÉA SEYDOUX|1|2013|Actrice française|La Vie d'Adèle|James Bond girl dans 007 Spectre et Mourir peut attendre.
+ZENDAYA|1|2021|Actrice américaine|Dune|Double lauréate de l'Emmy Award pour la série Euphoria.
+JULIE ANDREWS|1|1964|Actrice britannique|Mary Poppins|Oscar de la meilleure actrice pour son premier rôle au cinéma.
+ELIZABETH TAYLOR|1|1963|Actrice britannico-américaine|Cléopâtre|Mariée huit fois, dont deux fois avec Richard Burton.
+DEMI MOORE|1|1990|Actrice américaine|Ghost|Nommée à l'Oscar pour The Substance.
+CAMERON DIAZ|1|1998|Actrice américaine|Mary à tout prix|Révélée face à Jim Carrey dans The Mask.
+MONICA BELLUCCI|1|2000|Actrice italienne|Malèna|James Bond girl à 50 ans dans 007 Spectre.
+CARRIE FISHER|1|1977|Actrice américaine|La Guerre des étoiles|Elle a incarné la princesse Leia.
+CHARLOTTE GAINSBOURG|2|2009|Actrice franco-britannique|Antichrist|Prix d'interprétation à Cannes pour Antichrist.
+ISABELLE HUPPERT|2|2016|Actrice française|Elle|Deux prix d'interprétation à Cannes, pour Violette Nozière et La Pianiste.
+ISABELLE ADJANI|2|1983|Actrice française|L'Été meurtrier|Record de cinq Césars de la meilleure actrice.
+JEANNE MOREAU|2|1962|Actrice française|Jules et Jim|Première femme élue à l'Académie des beaux-arts.
+SIMONE SIGNORET|2|1952|Actrice française|Casque d'or|Oscar de la meilleure actrice pour Les Chemins de la haute ville.
+MIOU-MIOU|2|1974|Actrice française|Les Valseuses|César de la meilleure actrice pour La Dérobade.
+INGRID BERGMAN|2|1942|Actrice suédoise|Casablanca|Trois Oscars au cours de sa carrière.
+VIVIEN LEIGH|2|1939|Actrice britannique|Autant en emporte le vent|Deux Oscars, pour Scarlett O'Hara et Blanche DuBois.
+JUDY GARLAND|2|1939|Actrice américaine|Le Magicien d'Oz|Elle est la mère de Liza Minnelli.
+PENÉLOPE CRUZ|2|2008|Actrice espagnole|Vicky Cristina Barcelona|Première actrice espagnole récompensée d'un Oscar.
+MICHELLE YEOH|2|2022|Actrice malaisienne|Everything Everywhere All at Once|Première actrice d'origine asiatique oscarisée comme meilleure actrice.
+CATE BLANCHETT|2|1998|Actrice australienne|Elizabeth|Deux Oscars, pour Aviator et Blue Jasmine.
+SIGOURNEY WEAVER|2|1979|Actrice américaine|Alien|Elle incarne Ellen Ripley dans la saga Alien.
+JAMIE LEE CURTIS|2|1978|Actrice américaine|Halloween|Oscar du meilleur second rôle pour Everything Everywhere All at Once.
+SANDRA BULLOCK|2|1994|Actrice américaine|Speed|Oscar de la meilleure actrice pour The Blind Side.
+WHOOPI GOLDBERG|2|1990|Actrice américaine|Ghost|Elle fait partie des rares artistes lauréats d'un Emmy, d'un Grammy, d'un Oscar et d'un Tony.
+JENNIFER LAWRENCE|2|2012|Actrice américaine|Hunger Games|Oscar de la meilleure actrice pour Happiness Therapy.
+ANNE HATHAWAY|2|2006|Actrice américaine|Le diable s'habille en Prada|Oscar du meilleur second rôle pour Les Misérables.
+CHARLIZE THERON|2|2003|Actrice sud-africaine|Monster|Oscar de la meilleure actrice pour Monster.
+HELEN MIRREN|2|2006|Actrice britannique|The Queen|Oscar pour son interprétation d'Élisabeth II.
+JUDI DENCH|2|1995|Actrice britannique|GoldenEye|Elle a incarné M, la patronne de James Bond, de GoldenEye à Skyfall.
+MAGGIE SMITH|2|2001|Actrice britannique|Harry Potter à l'école des sorciers|Elle y incarne le professeur McGonagall.
+DIANE KEATON|2|1977|Actrice américaine|Annie Hall|Oscar de la meilleure actrice pour Annie Hall.
+VALÉRIE LEMERCIER|2|1993|Actrice française|Les Visiteurs|César du meilleur second rôle pour Les Visiteurs.
+JOSIANE BALASKO|2|1978|Actrice et réalisatrice française|Les Bronzés|César du meilleur scénario pour Gazon maudit.
+BÉRÉNICE BEJO|2|2011|Actrice franco-argentine|The Artist|Prix d'interprétation à Cannes pour Le Passé.
+MÉLANIE LAURENT|2|2009|Actrice et réalisatrice française|Inglourious Basterds|César du meilleur espoir pour Je vais bien, ne t'en fais pas.
+EVA GREEN|2|2006|Actrice française|Casino Royale|Elle est la fille de l'actrice Marlène Jobert.
+VIRGINIE EFIRA|2|2022|Actrice belge|Revoir Paris|César de la meilleure actrice pour Revoir Paris.
+DREW BARRYMORE|2|1982|Actrice américaine|E.T. l'extra-terrestre|Elle n'avait que 6 ans lors du tournage d'E.T.
+KEIRA KNIGHTLEY|2|2003|Actrice britannique|Pirates des Caraïbes|Elle a été révélée par Joue-la comme Beckham.
+GWYNETH PALTROW|2|1998|Actrice américaine|Shakespeare in Love|Oscar de la meilleure actrice pour Shakespeare in Love.
+JANE BIRKIN|2|1969|Actrice et chanteuse britannique|La Piscine|Le sac Birkin d'Hermès porte son nom.
+JANE FONDA|2|1971|Actrice américaine|Klute|Deux Oscars, pour Klute et Le Retour.
+MIREILLE DARC|2|1972|Actrice française|Le Grand Blond avec une chaussure noire|Sa robe au dos nu dans ce film est restée célèbre.
+MICHELLE PFEIFFER|2|1992|Actrice américaine|Batman : Le Défi|Elle y incarne Catwoman.
+WINONA RYDER|2|1990|Actrice américaine|Edward aux mains d'argent|Elle joue Joyce Byers dans la série Stranger Things.
+UMA THURMAN|2|1994|Actrice américaine|Pulp Fiction|Elle incarne la Mariée dans Kill Bill.
+MILLA JOVOVICH|2|1997|Actrice américaine née en Ukraine|Le Cinquième Élément|Elle y incarne Leeloo.
+GAL GADOT|2|2017|Actrice israélienne|Wonder Woman|Elle a été Miss Israël en 2004.
+CÉCILE DE FRANCE|2|2002|Actrice belge|L'Auberge espagnole|César du meilleur espoir pour L'Auberge espagnole.
+CAMILLE COTTIN|2|2015|Actrice française|Connasse, princesse des cœurs|Elle s'est fait connaître avec la série Connasse, puis Dix pour cent.
+ALEXANDRA LAMY|2|2009|Actrice française|Ricky|Révélée par la série Un gars, une fille avec Jean Dujardin.
+ISABELLE NANTY|2|2011|Actrice française|Les Tuche|Elle joue Georgette, la buraliste hypocondriaque d'Amélie Poulain.
+VANESSA PARADIS|2|1989|Actrice et chanteuse française|Noce blanche|César du meilleur espoir pour Noce blanche.
+CATHERINE ZETA-JONES|2|2002|Actrice britannique|Chicago|Oscar du meilleur second rôle pour Chicago.
+RENÉE ZELLWEGER|2|2001|Actrice américaine|Le Journal de Bridget Jones|Deux Oscars, pour Retour à Cold Mountain et Judy.
+GLENN CLOSE|2|1987|Actrice américaine|Liaison fatale|Nommée huit fois à l'Oscar sans jamais le remporter.
+OLIVIA NEWTON-JOHN|2|1978|Actrice et chanteuse britannico-australienne|Grease|Elle y incarne Sandy face à John Travolta.

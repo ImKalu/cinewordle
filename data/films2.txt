@@ -1,0 +1,48 @@
+# cat=film
+SUEURS FROIDES|2|1958|Thriller · États-Unis|Alfred Hitchcock|Élu meilleur film de tous les temps par la revue Sight and Sound en 2012.
+FENÊTRE SUR COUR|2|1954|Thriller · États-Unis|Alfred Hitchcock|James Stewart, immobilisé dans un fauteuil roulant, espionne ses voisins.
+BEN-HUR|2|1959|Péplum · États-Unis|William Wyler|La course de chars est l'une des scènes les plus célèbres de l'histoire du cinéma.
+LAWRENCE D'ARABIE|2|1962|Aventure · Royaume-Uni|David Lean|Peter O'Toole y trouve le rôle de sa vie.
+LE MAGICIEN D'OZ|2|1939|Comédie musicale · États-Unis|Victor Fleming|Judy Garland y chante « Over the Rainbow ».
+CASABLANCA|2|1942|Drame romantique · États-Unis|Michael Curtiz|Humphrey Bogart et Ingrid Bergman, sur fond de Seconde Guerre mondiale.
+CITIZEN KANE|2|1941|Drame · États-Unis|Orson Welles|« Rosebud » : le dernier mot de Charles Foster Kane.
+CERTAINS L'AIMENT CHAUD|2|1959|Comédie · États-Unis|Billy Wilder|« Personne n'est parfait » : sa réplique finale est culte.
+LES TEMPS MODERNES|2|1936|Comédie · États-Unis|Charlie Chaplin|Charlot y est aux prises avec le travail à la chaîne.
+LA DOLCE VITA|2|1960|Drame · Italie|Federico Fellini|Palme d'or 1960, célèbre pour le bain d'Anita Ekberg dans la fontaine de Trevi.
+2001 : L'ODYSSÉE DE L'ESPACE|2|1968|Science-fiction · Royaume-Uni|Stanley Kubrick|L'ordinateur HAL 9000 y est l'un des plus célèbres « méchants » du cinéma.
+ORANGE MÉCANIQUE|2|1971|Science-fiction · Royaume-Uni|Stanley Kubrick|Adapté du roman d'Anthony Burgess.
+APOCALYPSE NOW|2|1979|Guerre · États-Unis|Francis Ford Coppola|Palme d'or 1979, ex æquo avec Le Tambour.
+TAXI DRIVER|2|1976|Drame · États-Unis|Martin Scorsese|Palme d'or 1976 ; « You talkin' to me? » lance Robert De Niro à son miroir.
+LES AFFRANCHIS|2|1990|Film criminel · États-Unis|Martin Scorsese|Joe Pesci a remporté l'Oscar du meilleur second rôle.
+BLADE RUNNER|2|1982|Science-fiction · États-Unis|Ridley Scott|Adapté d'un roman de Philip K. Dick.
+LE PIANISTE|2|2002|Drame de guerre · France / Pologne|Roman Polanski|Palme d'or 2002 et Oscar du meilleur acteur pour Adrien Brody.
+LA VIE D'ADÈLE|2|2013|Drame · France|Abdellatif Kechiche|La Palme d'or a été remise au réalisateur et à ses deux actrices.
+ANATOMIE D'UNE CHUTE|2|2023|Drame judiciaire · France|Justine Triet|Palme d'or 2023 et Oscar du meilleur scénario original.
+THE ARTIST|2|2011|Comédie dramatique · France|Michel Hazanavicius|Film muet en noir et blanc, Oscar du meilleur film et du meilleur acteur pour Jean Dujardin.
+LES 400 COUPS|2|1959|Drame · France|François Truffaut|Première apparition d'Antoine Doinel, joué par Jean-Pierre Léaud.
+À BOUT DE SOUFFLE|2|1960|Drame policier · France|Jean-Luc Godard|Manifeste de la Nouvelle Vague, avec Jean-Paul Belmondo et Jean Seberg.
+LES VALSEUSES|2|1974|Comédie dramatique · France|Bertrand Blier|Il a révélé Gérard Depardieu, Patrick Dewaere et Miou-Miou.
+LA BOUM|2|1980|Comédie · France|Claude Pinoteau|Révélation de Sophie Marceau, 13 ans, sur la chanson « Reality ».
+L'AILE OU LA CUISSE|2|1976|Comédie · France|Claude Zidi|Louis de Funès y donne la réplique à Coluche.
+LA SOUPE AUX CHOUX|2|1981|Comédie · France|Jean Girault|Louis de Funès et Jacques Villeret y reçoivent la visite d'un extraterrestre.
+LE CORNIAUD|2|1965|Comédie · France|Gérard Oury|Premier duo Bourvil – Louis de Funès sous la direction de Gérard Oury.
+DIDIER|2|1997|Comédie · France|Alain Chabat|Jean-Pierre Bacri y découvre que son chien s'est transformé en homme.
+NIKITA|2|1990|Action · France|Luc Besson|Anne Parillaud a remporté le César de la meilleure actrice.
+CYRANO DE BERGERAC|2|1990|Drame historique · France|Jean-Paul Rappeneau|Gérard Depardieu a reçu le prix d'interprétation à Cannes.
+JEAN DE FLORETTE|2|1986|Drame · France|Claude Berri|D'après Marcel Pagnol ; l'histoire se poursuit dans Manon des sources.
+LE SALAIRE DE LA PEUR|2|1953|Thriller · France|Henri-Georges Clouzot|Grand Prix à Cannes et Ours d'or à Berlin la même année.
+LES SEPT SAMOURAÏS|2|1954|Action · Japon|Akira Kurosawa|Il a inspiré le western Les Sept Mercenaires.
+MON VOISIN TOTORO|2|1988|Animation · Japon|Hayao Miyazaki|Totoro est devenu l'emblème du studio Ghibli.
+FARGO|2|1996|Policier · États-Unis|Joel et Ethan Coen|Frances McDormand a remporté l'Oscar de la meilleure actrice.
+THE BIG LEBOWSKI|2|1998|Comédie · États-Unis|Joel et Ethan Coen|Jeff Bridges y incarne « le Duc », fan de bowling et de White Russian.
+RESERVOIR DOGS|2|1992|Film criminel · États-Unis|Quentin Tarantino|Premier long métrage de Tarantino, dont les gangsters portent des noms de couleurs.
+MAD MAX : FURY ROAD|2|2015|Action · Australie|George Miller|Il a remporté 6 Oscars, notamment pour le montage et les costumes.
+WHIPLASH|2|2014|Drame musical · États-Unis|Damien Chazelle|J. K. Simmons a remporté l'Oscar du meilleur second rôle.
+GET OUT|2|2017|Horreur · États-Unis|Jordan Peele|Oscar du meilleur scénario original.
+TRAINSPOTTING|2|1996|Comédie dramatique · Royaume-Uni|Danny Boyle|Adapté du roman d'Irvine Welsh.
+LA VIE EST BELLE|2|1997|Comédie dramatique · Italie|Roberto Benigni|Oscar du meilleur acteur pour Roberto Benigni.
+CINEMA PARADISO|2|1988|Drame · Italie|Giuseppe Tornatore|Oscar du meilleur film étranger, sur une musique d'Ennio Morricone.
+LA MÔME|2|2007|Biopic · France|Olivier Dahan|Marion Cotillard a remporté l'Oscar de la meilleure actrice en incarnant Édith Piaf.
+UN PROPHÈTE|2|2009|Drame carcéral · France|Jacques Audiard|Grand Prix à Cannes et 9 Césars ; révélation de Tahar Rahim.
+LE GRAND BAIN|2|2018|Comédie · France|Gilles Lellouche|Une bande d'hommes se lance dans la natation synchronisée.
+KIRIKOU ET LA SORCIÈRE|2|1998|Animation · France|Michel Ocelot|La musique est signée Youssou N'Dour.

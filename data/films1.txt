@@ -1,0 +1,62 @@
+# cat=film
+# RÉPONSE|niveau|année|genre · pays|réalisation|anecdote
+LE PARRAIN|1|1972|Drame criminel · États-Unis|Francis Ford Coppola|Marlon Brando a refusé son Oscar du meilleur acteur pour ce rôle.
+TITANIC|1|1997|Drame romantique · États-Unis|James Cameron|Il a remporté 11 Oscars, un record partagé avec Ben-Hur et Le Retour du roi.
+AVATAR|1|2009|Science-fiction · États-Unis|James Cameron|Il est devenu le plus gros succès de l'histoire du box-office mondial.
+INTOUCHABLES|1|2011|Comédie dramatique · France|Olivier Nakache et Éric Toledano|Omar Sy a remporté le César du meilleur acteur pour son rôle de Driss.
+LES BRONZÉS|1|1978|Comédie · France|Patrice Leconte|La troupe du Splendid y joue des vacanciers dans un club en Côte d'Ivoire.
+LE DÎNER DE CONS|1|1998|Comédie · France|Francis Veber|Francis Veber l'a adapté de sa propre pièce de théâtre.
+LA GRANDE VADROUILLE|1|1966|Comédie · France|Gérard Oury|Il est resté plus de 40 ans le plus gros succès d'un film français en salles.
+LES DENTS DE LA MER|1|1975|Thriller · États-Unis|Steven Spielberg|Le requin mécanique, surnommé Bruce, tombait sans cesse en panne pendant le tournage.
+E.T. L'EXTRA-TERRESTRE|1|1982|Science-fiction · États-Unis|Steven Spielberg|La musique de John Williams lui a valu l'Oscar de la meilleure partition.
+RETOUR VERS LE FUTUR|1|1985|Science-fiction · États-Unis|Robert Zemeckis|Eric Stoltz a d'abord tourné le rôle de Marty avant d'être remplacé par Michael J. Fox.
+PULP FICTION|1|1994|Film criminel · États-Unis|Quentin Tarantino|Palme d'or au Festival de Cannes 1994.
+MATRIX|1|1999|Science-fiction · États-Unis|Lana et Lilly Wachowski|Il a popularisé le « bullet time », qui fige l'action pendant que la caméra tourne autour.
+GLADIATOR|1|2000|Péplum · États-Unis|Ridley Scott|Oscar du meilleur film et du meilleur acteur pour Russell Crowe.
+INCEPTION|1|2010|Science-fiction · États-Unis|Christopher Nolan|La toupie de la scène finale laisse volontairement planer le doute.
+ALIEN|1|1979|Science-fiction horrifique · États-Unis|Ridley Scott|La créature a été imaginée par l'artiste suisse H. R. Giger.
+ROCKY|1|1976|Drame sportif · États-Unis|John G. Avildsen|Sylvester Stallone en a écrit le scénario et refusait de le vendre sans en être la vedette.
+GREASE|1|1978|Comédie musicale · États-Unis|Randal Kleiser|John Travolta et Olivia Newton-John y chantent « You're the One That I Want ».
+LE ROI LION|1|1994|Animation · États-Unis|Roger Allers et Rob Minkoff|Elton John en a composé les chansons, sur des paroles de Tim Rice.
+TOY STORY|1|1995|Animation · États-Unis|John Lasseter|Premier long métrage entièrement réalisé en images de synthèse.
+LES VISITEURS|1|1993|Comédie · France|Jean-Marie Poiré|Christian Clavier y incarne Jacquouille la Fripouille.
+LA HAINE|1|1995|Drame · France|Mathieu Kassovitz|Prix de la mise en scène au Festival de Cannes 1995.
+LÉON|1|1994|Thriller · France|Luc Besson|Premier grand rôle de Natalie Portman, alors âgée de 12 ans.
+LE GRAND BLEU|1|1988|Drame · France|Luc Besson|Inspiré de la rivalité entre les apnéistes Jacques Mayol et Enzo Maiorca.
+TAXI|1|1998|Comédie d'action · France|Gérard Pirès|Écrit et produit par Luc Besson, il se déroule à Marseille.
+FORREST GUMP|1|1994|Comédie dramatique · États-Unis|Robert Zemeckis|« Ma maman disait toujours : la vie, c'est comme une boîte de chocolats. »
+SEVEN|1|1995|Thriller · États-Unis|David Fincher|Brad Pitt et Morgan Freeman y traquent un tueur inspiré des sept péchés capitaux.
+SCARFACE|1|1983|Film criminel · États-Unis|Brian De Palma|Remake du film de Howard Hawks sorti en 1932.
+JOKER|1|2019|Drame · États-Unis|Todd Phillips|Lion d'or à Venise et Oscar du meilleur acteur pour Joaquin Phoenix.
+PSYCHOSE|1|1960|Thriller · États-Unis|Alfred Hitchcock|La célèbre scène de la douche a demandé une semaine de tournage.
+LES TONTONS FLINGUEURS|1|1963|Comédie policière · France|Georges Lautner|Les dialogues de Michel Audiard sont devenus cultes.
+LA CITÉ DE LA PEUR|1|1994|Comédie · France|Alain Berbérian|Écrit par Les Nuls, il parodie le Festival de Cannes et les films d'horreur.
+LES CHORISTES|1|2004|Drame · France|Christophe Barratier|Gérard Jugnot y incarne un surveillant qui monte une chorale d'enfants.
+LE CINQUIÈME ÉLÉMENT|1|1997|Science-fiction · France|Luc Besson|Jean Paul Gaultier a dessiné les costumes du film.
+LA LA LAND|1|2016|Comédie musicale · États-Unis|Damien Chazelle|Il a été annoncé par erreur Oscar du meilleur film, avant que le prix ne revienne à Moonlight.
+INTERSTELLAR|1|2014|Science-fiction · États-Unis|Christopher Nolan|Le physicien Kip Thorne a conseillé l'équipe pour représenter le trou noir Gargantua.
+SHINING|1|1980|Horreur · Royaume-Uni / États-Unis|Stanley Kubrick|Stephen King, auteur du roman, n'a jamais aimé cette adaptation.
+LES ÉVADÉS|1|1994|Drame carcéral · États-Unis|Frank Darabont|Adapté d'une nouvelle de Stephen King.
+FIGHT CLUB|1|1999|Thriller · États-Unis|David Fincher|Adapté du roman de Chuck Palahniuk.
+LA LISTE DE SCHINDLER|1|1993|Drame historique · États-Unis|Steven Spielberg|Tourné presque entièrement en noir et blanc, il a reçu 7 Oscars.
+TERMINATOR|1|1984|Science-fiction · États-Unis|James Cameron|« I'll be back » est devenue l'une des répliques les plus célèbres du cinéma.
+BARBIE|1|2023|Comédie · États-Unis|Greta Gerwig|Plus gros succès de l'année 2023 au box-office mondial.
+OPPENHEIMER|1|2023|Drame biographique · États-Unis|Christopher Nolan|Oscar du meilleur film, du meilleur réalisateur et du meilleur acteur pour Cillian Murphy.
+PARASITE|1|2019|Thriller · Corée du Sud|Bong Joon-ho|Premier film non anglophone à remporter l'Oscar du meilleur film.
+LE VOYAGE DE CHIHIRO|1|2001|Animation · Japon|Hayao Miyazaki|Ours d'or à Berlin et Oscar du meilleur film d'animation.
+DUNE|1|2021|Science-fiction · États-Unis|Denis Villeneuve|David Lynch avait déjà adapté le roman de Frank Herbert en 1984.
+TOP GUN|1|1986|Action · États-Unis|Tony Scott|Tom Cruise y joue un pilote de chasse, sur fond de « Take My Breath Away ».
+GHOST|1|1990|Drame romantique · États-Unis|Jerry Zucker|Whoopi Goldberg a remporté l'Oscar du meilleur second rôle.
+PRETTY WOMAN|1|1990|Comédie romantique · États-Unis|Garry Marshall|Il a fait de Julia Roberts une star mondiale.
+DIRTY DANCING|1|1987|Romance · États-Unis|Emile Ardolino|« On ne laisse pas Bébé dans un coin. »
+SHREK|1|2001|Animation · États-Unis|Andrew Adamson et Vicky Jenson|Premier lauréat de l'Oscar du meilleur film d'animation.
+RATATOUILLE|1|2007|Animation · États-Unis|Brad Bird|Un rat rêve de devenir grand chef dans un restaurant parisien.
+LE MONDE DE NEMO|1|2003|Animation · États-Unis|Andrew Stanton|Un poisson-clown traverse l'océan pour retrouver son fils.
+MAMMA MIA !|1|2008|Comédie musicale · Royaume-Uni|Phyllida Lloyd|Toute l'histoire est construite autour des chansons d'ABBA.
+SPIDER-MAN|1|2002|Super-héros · États-Unis|Sam Raimi|Tobey Maguire y incarne Peter Parker.
+BATMAN|1|1989|Super-héros · États-Unis|Tim Burton|Jack Nicholson y incarne le Joker.
+MARY POPPINS|1|1964|Comédie musicale · États-Unis|Robert Stevenson|Julie Andrews a remporté l'Oscar de la meilleure actrice pour son premier rôle au cinéma.
+LE LIVRE DE LA JUNGLE|1|1967|Animation · États-Unis|Wolfgang Reitherman|Dernier long métrage d'animation supervisé par Walt Disney, mort pendant la production.
+ALADDIN|1|1992|Animation · États-Unis|Ron Clements et John Musker|Robin Williams prête sa voix au Génie dans la version originale.
+SOS FANTÔMES|1|1984|Comédie fantastique · États-Unis|Ivan Reitman|La chanson de Ray Parker Jr. est devenue un tube mondial.
+MEN IN BLACK|1|1997|Science-fiction · États-Unis|Barry Sonnenfeld|Will Smith et Tommy Lee Jones y surveillent les extraterrestres installés sur Terre.

@@ -1,0 +1,100 @@
+# cat=realisateur
+JEAN RENOIR|3|1939|Réalisateur français|La Règle du jeu|Il est le fils du peintre Auguste Renoir.
+MARCEL CARNÉ|3|1945|Réalisateur français|Les Enfants du paradis|Ses chefs-d'œuvre ont été écrits avec le poète Jacques Prévert.
+CLAUDE SAUTET|3|1970|Réalisateur français|Les Choses de la vie|Il a souvent dirigé Romy Schneider et Michel Piccoli.
+CLAUDE CHABROL|3|1970|Réalisateur français|Le Boucher|Il a souvent dirigé Isabelle Huppert, notamment dans La Cérémonie.
+ÉRIC ROHMER|3|1969|Réalisateur français|Ma nuit chez Maud|Auteur des Contes moraux et des Comédies et proverbes.
+ALAIN RESNAIS|3|1959|Réalisateur français|Hiroshima mon amour|Il a aussi réalisé Nuit et Brouillard, sur les camps nazis.
+JEAN-PIERRE MELVILLE|3|1967|Réalisateur français|Le Samouraï|Né Grumbach, il a emprunté son nom à l'auteur de Moby Dick.
+HENRI-GEORGES CLOUZOT|3|1953|Réalisateur français|Le Salaire de la peur|On l'a surnommé le « Hitchcock français ».
+JEAN COCTEAU|3|1946|Poète et réalisateur français|La Belle et la Bête|Aussi poète, dramaturge et dessinateur, il a réalisé Orphée.
+LOUIS MALLE|3|1987|Réalisateur français|Au revoir les enfants|Palme d'or pour Le Monde du silence, coréalisé avec Jacques-Yves Cousteau.
+BERTRAND BLIER|3|1974|Réalisateur français|Les Valseuses|Il est le fils de l'acteur Bernard Blier.
+BERTRAND TAVERNIER|3|1974|Réalisateur français|L'Horloger de Saint-Paul|Grand connaisseur et historien du cinéma américain.
+JULIA DUCOURNAU|3|2021|Réalisatrice française|Titane|Elle a été révélée par le film d'horreur Grave.
+CÉLINE SCIAMMA|3|2019|Réalisatrice française|Portrait de la jeune fille en feu|Prix du scénario à Cannes pour Portrait de la jeune fille en feu.
+FRANÇOIS OZON|3|2002|Réalisateur français|8 femmes|Il a aussi réalisé Swimming Pool, Potiche et Grâce à Dieu.
+ABDELLATIF KECHICHE|3|2013|Réalisateur franco-tunisien|La Vie d'Adèle|César du meilleur film pour L'Esquive.
+LADJ LY|3|2019|Réalisateur français|Les Misérables|Il a grandi à Montfermeil, où se déroule son film.
+MAÏWENN|3|2011|Réalisatrice française|Polisse|Elle a ouvert le Festival de Cannes 2023 avec Jeanne du Barry.
+COSTA-GAVRAS|3|1969|Réalisateur franco-grec|Z|Oscar du film étranger pour Z.
+YVES ROBERT|3|1962|Réalisateur français|La Guerre des boutons|« Si j'aurais su, j'aurais pas venu ! »
+QUENTIN DUPIEUX|3|2010|Réalisateur français|Rubber|Il est aussi musicien sous le nom de Mr. Oizo.
+MICHEL GONDRY|3|2004|Réalisateur français|Eternal Sunshine of the Spotless Mind|Oscar du meilleur scénario original pour ce film.
+JOHN FORD|3|1939|Réalisateur américain|La Chevauchée fantastique|Record de quatre Oscars du meilleur réalisateur.
+FRANK CAPRA|3|1946|Réalisateur américain|La vie est belle|Trois Oscars du meilleur réalisateur dans les années 1930.
+ELIA KAZAN|3|1954|Réalisateur américain|Sur les quais|Cofondateur de l'Actors Studio.
+KATHRYN BIGELOW|3|2008|Réalisatrice américaine|Démineurs|Première femme oscarisée comme meilleure réalisatrice.
+SPIKE LEE|3|1989|Réalisateur américain|Do the Right Thing|Premier président noir du jury du Festival de Cannes, en 2021.
+JORDAN PEELE|3|2017|Réalisateur américain|Get Out|Ancien humoriste du duo Key & Peele.
+XAVIER DOLAN|3|2014|Réalisateur québécois|Mommy|Prix du jury à Cannes pour Mommy, à 25 ans.
+GEORGE MILLER|3|2015|Réalisateur australien|Mad Max : Fury Road|Il était médecin avant de devenir cinéaste.
+JANE CAMPION|3|1993|Réalisatrice néo-zélandaise|La Leçon de piano|Première femme à remporter la Palme d'or.
+PARK CHAN-WOOK|3|2003|Réalisateur sud-coréen|Old Boy|Prix de la mise en scène à Cannes pour Decision to Leave.
+HIROKAZU KORE-EDA|3|2018|Réalisateur japonais|Une affaire de famille|Palme d'or pour Une affaire de famille.
+WONG KAR-WAI|3|2000|Réalisateur hongkongais|In the Mood for Love|Il porte presque toujours des lunettes noires.
+ZHANG YIMOU|3|1991|Réalisateur chinois|Épouses et Concubines|Il a mis en scène la cérémonie d'ouverture des JO de Pékin 2008.
+LUCHINO VISCONTI|3|1963|Réalisateur italien|Le Guépard|Aristocrate milanais, il a aussi réalisé Mort à Venise.
+VITTORIO DE SICA|3|1948|Réalisateur italien|Le Voleur de bicyclette|Quatre de ses films ont reçu un Oscar du film étranger.
+PAOLO SORRENTINO|3|2013|Réalisateur italien|La grande bellezza|Oscar du film étranger pour La grande bellezza.
+LUIS BUÑUEL|3|1967|Réalisateur espagnol naturalisé mexicain|Belle de jour|Oscar du film étranger pour Le Charme discret de la bourgeoisie.
+LARS VON TRIER|3|2000|Réalisateur danois|Dancer in the Dark|Cofondateur du mouvement Dogme 95.
+MICHAEL HANEKE|3|2009|Réalisateur autrichien|Le Ruban blanc|Deux Palmes d'or, pour Le Ruban blanc et Amour.
+WIM WENDERS|3|1984|Réalisateur allemand|Paris, Texas|Palme d'or pour Paris, Texas.
+WERNER HERZOG|3|1972|Réalisateur allemand|Aguirre, la colère de Dieu|Pour Fitzcarraldo, il a fait hisser un bateau par-dessus une colline.
+ANDREÏ TARKOVSKI|3|1979|Réalisateur soviétique|Stalker|Il n'a réalisé que sept longs métrages.
+ASGHAR FARHADI|3|2011|Réalisateur iranien|Une séparation|Deux Oscars du film étranger.
+KEN LOACH|3|2016|Réalisateur britannique|Moi, Daniel Blake|Deux Palmes d'or, dont une pour Moi, Daniel Blake.
+DAVID LEAN|3|1962|Réalisateur britannique|Lawrence d'Arabie|Deux Oscars du meilleur réalisateur.
+JOHN CARPENTER|3|1978|Réalisateur américain|Halloween|Il compose souvent lui-même la musique de ses films.
+BRIAN DE PALMA|3|1983|Réalisateur américain|Scarface|Admirateur d'Hitchcock, il affectionne l'écran partagé.
+M. NIGHT SHYAMALAN|3|1999|Réalisateur américain|Sixième Sens|Connu pour ses retournements de situation finaux.
+CHLOÉ ZHAO|3|2020|Réalisatrice sino-américaine|Nomadland|Deuxième femme oscarisée comme meilleure réalisatrice.
+DARREN ARONOFSKY|3|2010|Réalisateur américain|Black Swan|Lion d'or à Venise pour The Wrestler.
+PAUL THOMAS ANDERSON|3|2007|Réalisateur américain|There Will Be Blood|Il a été primé pour sa mise en scène à Cannes, Venise et Berlin.
+WILLIAM WYLER|3|1959|Réalisateur américain|Ben-Hur|Trois Oscars du meilleur réalisateur.
+SAM MENDES|3|1999|Réalisateur britannique|American Beauty|Il a réalisé deux James Bond : Skyfall et 007 Spectre.
+GIUSEPPE TORNATORE|3|1988|Réalisateur italien|Cinema Paradiso|Oscar du film étranger pour Cinema Paradiso.
+BERNARDO BERTOLUCCI|3|1987|Réalisateur italien|Le Dernier Empereur|Neuf Oscars pour Le Dernier Empereur.
+WILLIAM FRIEDKIN|3|1973|Réalisateur américain|L'Exorciste|Oscar du meilleur réalisateur pour French Connection.
+ROBERT BRESSON|4|1959|Réalisateur français|Pickpocket|Auteur des Notes sur le cinématographe.
+JULIEN DUVIVIER|4|1937|Réalisateur français|Pépé le Moko|Il a lancé la série des Don Camillo avec Fernandel.
+JEAN VIGO|4|1934|Réalisateur français|L'Atalante|Un prix décerné chaque année aux jeunes cinéastes porte son nom.
+MAURICE PIALAT|4|1987|Réalisateur français|Sous le soleil de Satan|« Si vous ne m'aimez pas, je peux vous dire que je ne vous aime pas non plus ! »
+CLAIRE DENIS|4|1999|Réalisatrice française|Beau Travail|Elle a grandi en Afrique, cadre de plusieurs de ses films.
+LEOS CARAX|4|1991|Réalisateur français|Les Amants du Pont-Neuf|Prix de la mise en scène à Cannes pour Annette.
+RENÉ CLÉMENT|4|1952|Réalisateur français|Jeux interdits|Il a aussi réalisé Plein Soleil avec Alain Delon.
+JACQUES BECKER|4|1952|Réalisateur français|Casque d'or|Il a été l'assistant de Jean Renoir.
+ABEL GANCE|4|1927|Réalisateur français|Napoléon|Il a projeté certaines scènes sur trois écrans juxtaposés.
+HOWARD HAWKS|4|1959|Réalisateur américain|Rio Bravo|Il a touché à tous les genres, du western à la comédie loufoque.
+SIDNEY LUMET|4|1957|Réalisateur américain|Douze Hommes en colère|Son premier film se déroule presque entièrement dans une salle de délibération.
+YASUJIRO OZU|4|1953|Réalisateur japonais|Voyage à Tokyo|Sa tombe porte un seul caractère, « mu », qui signifie le néant.
+SATYAJIT RAY|4|1955|Réalisateur indien|La Complainte du sentier|Il a reçu un Oscar d'honneur en 1992.
+PIER PAOLO PASOLINI|4|1964|Réalisateur italien|L'Évangile selon saint Matthieu|Il était aussi poète et romancier.
+ROBERTO ROSSELLINI|4|1945|Réalisateur italien|Rome, ville ouverte|Il a été l'époux d'Ingrid Bergman.
+NANNI MORETTI|4|2001|Réalisateur italien|La Chambre du fils|Palme d'or pour La Chambre du fils.
+THOMAS VINTERBERG|4|1998|Réalisateur danois|Festen|Oscar du film étranger pour Drunk.
+F. W. MURNAU|4|1922|Réalisateur allemand|Nosferatu|Parti à Hollywood, il y a réalisé L'Aurore.
+KRZYSZTOF KIEŚLOWSKI|4|1993|Réalisateur polonais|Trois Couleurs : Bleu|Auteur du Décalogue et de la trilogie Trois Couleurs.
+ABBAS KIAROSTAMI|4|1997|Réalisateur iranien|Le Goût de la cerise|Palme d'or pour Le Goût de la cerise.
+OUSMANE SEMBÈNE|4|1966|Réalisateur sénégalais|La Noire de…|Surnommé « le père du cinéma africain ».
+RYUSUKE HAMAGUCHI|4|2021|Réalisateur japonais|Drive My Car|Oscar du film international pour Drive My Car.
+AKI KAURISMÄKI|4|2002|Réalisateur finlandais|L'Homme sans passé|Grand Prix à Cannes pour L'Homme sans passé.
+RUBEN ÖSTLUND|4|2022|Réalisateur suédois|Sans filtre|Deux Palmes d'or, pour The Square et Sans filtre.
+BRUNO DUMONT|4|1999|Réalisateur français|L'Humanité|Deux Grands Prix à Cannes, pour L'Humanité et Flandres.
+ALAIN CORNEAU|4|1991|Réalisateur français|Tous les matins du monde|César de la meilleure réalisation pour Tous les matins du monde.
+PATRICE CHÉREAU|4|1994|Réalisateur et metteur en scène français|La Reine Margot|Prix du jury à Cannes pour La Reine Margot.
+OLIVIER ASSAYAS|4|2016|Réalisateur français|Personal Shopper|Prix de la mise en scène à Cannes pour Personal Shopper.
+GASPAR NOÉ|4|2002|Réalisateur franco-argentin|Irréversible|Il a aussi réalisé Enter the Void et Climax.
+CHANTAL AKERMAN|4|1975|Réalisatrice belge|Jeanne Dielman|Jeanne Dielman a été élu meilleur film de tous les temps par Sight and Sound en 2022.
+CORALIE FARGEAT|4|2024|Réalisatrice française|The Substance|Prix du scénario à Cannes pour The Substance.
+ROBERT ALTMAN|4|1970|Réalisateur américain|M*A*S*H|Palme d'or pour M*A*S*H.
+TERRENCE MALICK|4|2011|Réalisateur américain|The Tree of Life|Palme d'or pour The Tree of Life.
+WALTER SALLES|4|1998|Réalisateur brésilien|Central do Brasil|Ours d'or à Berlin pour Central do Brasil.
+NURI BILGE CEYLAN|4|2014|Réalisateur turc|Winter Sleep|Palme d'or pour Winter Sleep.
+JAFAR PANAHI|4|2015|Réalisateur iranien|Taxi Téhéran|Ours d'or à Berlin pour Taxi Téhéran, tourné clandestinement.
+KENJI MIZOGUCHI|4|1953|Réalisateur japonais|Les Contes de la lune vague après la pluie|Lion d'argent à la Mostra de Venise pour ce film.
+ABDERRAHMANE SISSAKO|4|2014|Réalisateur mauritanien|Timbuktu|Sept Césars pour Timbuktu, dont ceux du meilleur film et de la réalisation.
+MATI DIOP|4|2019|Réalisatrice franco-sénégalaise|Atlantique|Grand Prix à Cannes pour Atlantique.
+NADINE LABAKI|4|2007|Réalisatrice libanaise|Caramel|Prix du jury à Cannes pour Capharnaüm.
+BOB FOSSE|4|1972|Réalisateur et chorégraphe américain|Cabaret|Oscar du meilleur réalisateur pour Cabaret, l'année du Parrain.

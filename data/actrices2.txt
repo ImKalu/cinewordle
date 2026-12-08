@@ -1,0 +1,86 @@
+# cat=actrice
+ARLETTY|3|1938|Actrice française|Hôtel du Nord|De son vrai nom Léonie Bathiat.
+MICHÈLE MORGAN|3|1938|Actrice française|Le Quai des brumes|Premier prix d'interprétation féminine du Festival de Cannes, en 1946.
+DANIELLE DARRIEUX|3|1953|Actrice française|Madame de…|Sa carrière au cinéma s'est étendue sur près de 80 ans.
+ANNIE GIRARDOT|3|1960|Actrice française|Rocco et ses frères|César de la meilleure actrice pour Docteur Françoise Gailland.
+ADÈLE EXARCHOPOULOS|3|2013|Actrice française|La Vie d'Adèle|Palme d'or partagée avec Léa Seydoux et Abdellatif Kechiche.
+EMMANUELLE BÉART|3|1986|Actrice française|Manon des sources|César du meilleur second rôle pour Manon des sources.
+KARIN VIARD|3|1999|Actrice française|Haut les cœurs !|César de la meilleure actrice pour Haut les cœurs !
+SANDRINE BONNAIRE|3|1983|Actrice française|À nos amours|Révélée à 15 ans par Maurice Pialat.
+NATHALIE BAYE|3|1982|Actrice française|La Balance|Quatre Césars, dont celui de la meilleure actrice pour La Balance.
+ANNA KARINA|3|1965|Actrice franco-danoise|Pierrot le fou|Muse de Jean-Luc Godard dans les années 1960.
+JEAN SEBERG|3|1960|Actrice américaine|À bout de souffle|« New York Herald Tribune ! » crie-t-elle sur les Champs-Élysées.
+ANOUK AIMÉE|3|1966|Actrice française|Un homme et une femme|On la voit aussi dans La Dolce Vita et dans Lola de Jacques Demy.
+AGNÈS JAOUI|3|2000|Actrice et réalisatrice française|Le Goût des autres|Elle coécrivait ses films avec Jean-Pierre Bacri.
+FANNY ARDANT|3|1981|Actrice française|La Femme d'à côté|Elle a été la compagne de François Truffaut.
+ADÈLE HAENEL|3|2019|Actrice française|Portrait de la jeune fille en feu|César de la meilleure actrice pour Les Combattants.
+SANDRA HÜLLER|3|2023|Actrice allemande|Anatomie d'une chute|La même année, elle joue aussi dans La Zone d'intérêt.
+GRETA GARBO|3|1939|Actrice suédoise|Ninotchka|« Garbo rit ! » annonçait l'affiche de Ninotchka.
+MARLENE DIETRICH|3|1930|Actrice germano-américaine|L'Ange bleu|Révélée par Josef von Sternberg.
+BETTE DAVIS|3|1950|Actrice américaine|Ève|Première femme à présider l'Académie des Oscars.
+KATHARINE HEPBURN|3|1967|Actrice américaine|Devine qui vient dîner…|Record de quatre Oscars de la meilleure actrice.
+RITA HAYWORTH|3|1946|Actrice américaine|Gilda|Son numéro du gant retiré dans Gilda est resté célèbre.
+AVA GARDNER|3|1953|Actrice américaine|Mogambo|Elle a été l'épouse de Frank Sinatra.
+CLAUDIA CARDINALE|3|1963|Actrice italienne|Le Guépard|Elle est née à Tunis.
+GONG LI|3|1991|Actrice chinoise|Épouses et Concubines|Muse du réalisateur Zhang Yimou.
+MAGGIE CHEUNG|3|2000|Actrice hongkongaise|In the Mood for Love|Prix d'interprétation à Cannes pour Clean.
+ZHANG ZIYI|3|2000|Actrice chinoise|Tigre et Dragon|Elle tient le rôle principal de Mémoires d'une geisha.
+TILDA SWINTON|3|1992|Actrice britannique|Orlando|Oscar du meilleur second rôle pour Michael Clayton.
+FRANCES MCDORMAND|3|1996|Actrice américaine|Fargo|Trois Oscars de la meilleure actrice.
+VIOLA DAVIS|3|2016|Actrice américaine|Fences|Oscar du meilleur second rôle pour Fences.
+LUPITA NYONG'O|3|2013|Actrice kényano-mexicaine|12 Years a Slave|Oscar du meilleur second rôle pour son premier long métrage.
+FAYE DUNAWAY|3|1967|Actrice américaine|Bonnie et Clyde|Oscar de la meilleure actrice pour Network.
+REESE WITHERSPOON|3|2005|Actrice américaine|Walk the Line|Oscar pour son rôle de June Carter.
+CHARLOTTE RAMPLING|3|2003|Actrice britannique|Swimming Pool|Elle vit en France depuis les années 1970 et tourne souvent en français.
+LAUREN BACALL|3|1944|Actrice américaine|Le Port de l'angoisse|Elle a épousé Humphrey Bogart, rencontré sur ce tournage.
+GINGER ROGERS|3|1935|Actrice et danseuse américaine|Le Danseur du dessus|Oscar de la meilleure actrice pour Kitty Foyle.
+KIM NOVAK|3|1958|Actrice américaine|Sueurs froides|Elle y joue un double rôle, Madeleine et Judy.
+TIPPI HEDREN|3|1963|Actrice américaine|Les Oiseaux|Elle est la mère de l'actrice Melanie Griffith.
+JANET LEIGH|3|1960|Actrice américaine|Psychose|Elle est la mère de Jamie Lee Curtis.
+SISSY SPACEK|3|1976|Actrice américaine|Carrie|Oscar de la meilleure actrice pour Nashville Lady.
+SUSAN SARANDON|3|1991|Actrice américaine|Thelma et Louise|Oscar de la meilleure actrice pour La Dernière Marche.
+GEENA DAVIS|3|1991|Actrice américaine|Thelma et Louise|Oscar du meilleur second rôle pour Voyageur malgré lui.
+KIM BASINGER|3|1997|Actrice américaine|L.A. Confidential|Oscar du meilleur second rôle pour L.A. Confidential.
+SALMA HAYEK|3|2002|Actrice mexicaine|Frida|Nommée à l'Oscar pour son rôle de Frida Kahlo.
+RITA MORENO|3|1961|Actrice portoricaine|West Side Story|Oscar du meilleur second rôle pour son rôle d'Anita.
+FLORENCE PUGH|3|2019|Actrice britannique|Midsommar|Nommée à l'Oscar pour Les Filles du docteur March.
+SAOIRSE RONAN|3|2017|Actrice irlando-américaine|Lady Bird|Nommée quatre fois à l'Oscar avant ses 30 ans.
+ANYA TAYLOR-JOY|3|2024|Actrice américano-britannique|Furiosa|Star de la série Le Jeu de la dame.
+JULIANNE MOORE|3|2014|Actrice américaine|Still Alice|Récompensée à Cannes, Venise, Berlin et aux Oscars.
+HILARY SWANK|3|2004|Actrice américaine|Million Dollar Baby|Deux Oscars, pour Boys Don't Cry et Million Dollar Baby.
+KATHY BATES|3|1990|Actrice américaine|Misery|Oscar de la meilleure actrice pour Misery.
+ISABELLA ROSSELLINI|3|1986|Actrice italo-américaine|Blue Velvet|Fille d'Ingrid Bergman et de Roberto Rossellini.
+KIRSTEN DUNST|3|2006|Actrice américaine|Marie-Antoinette|Prix d'interprétation à Cannes pour Melancholia.
+AISHWARYA RAI|3|2002|Actrice indienne|Devdas|Elle a été Miss Monde en 1994.
+SHIRLEY MACLAINE|3|1960|Actrice américaine|La Garçonnière|Oscar de la meilleure actrice pour Tendres Passions.
+BARBRA STREISAND|3|1968|Actrice et chanteuse américaine|Funny Girl|Oscar pour Funny Girl, ex æquo avec Katharine Hepburn.
+LIZA MINNELLI|3|1972|Actrice et chanteuse américaine|Cabaret|Oscar de la meilleure actrice pour Cabaret.
+NATALIE WOOD|3|1961|Actrice américaine|West Side Story|Elle a joué aux côtés de James Dean dans La Fureur de vivre.
+MARLÈNE JOBERT|3|1970|Actrice française|Le Passager de la pluie|Elle est la mère de l'actrice Eva Green.
+ISABELLE CARRÉ|3|2002|Actrice française|Se souvenir des belles choses|César de la meilleure actrice pour Se souvenir des belles choses.
+SANDRINE KIBERLAIN|3|1995|Actrice française|En avoir (ou pas)|César de la meilleure actrice pour 9 mois ferme.
+EMMANUELLE DEVOS|3|2001|Actrice française|Sur mes lèvres|César de la meilleure actrice pour Sur mes lèvres.
+MARINA FOÏS|3|2011|Actrice française|Polisse|Ancienne membre de la troupe des Robins des Bois.
+LÉA DRUCKER|3|2017|Actrice française|Jusqu'à la garde|César de la meilleure actrice pour Jusqu'à la garde.
+BÉATRICE DALLE|3|1986|Actrice française|37°2 le matin|Elle y incarne Betty, son tout premier rôle.
+ANNE PARILLAUD|3|1990|Actrice française|Nikita|César de la meilleure actrice pour Nikita.
+CAROLE BOUQUET|3|1981|Actrice française|Rien que pour vos yeux|César de la meilleure actrice pour Trop belle pour toi.
+LEÏLA BEKHTI|3|2010|Actrice française|Tout ce qui brille|César du meilleur espoir pour Tout ce qui brille.
+CATHERINE FROT|3|2015|Actrice française|Marguerite|César de la meilleure actrice pour Marguerite.
+YOLANDE MOREAU|3|2008|Actrice belge|Séraphine|César de la meilleure actrice pour Séraphine.
+EMMANUELLE RIVA|4|1959|Actrice française|Hiroshima mon amour|À 85 ans, elle a été nommée à l'Oscar de la meilleure actrice pour Amour.
+DELPHINE SEYRIG|4|1961|Actrice française|L'Année dernière à Marienbad|Égérie d'Alain Resnais et de Chantal Akerman.
+BERNADETTE LAFONT|4|1973|Actrice française|La Maman et la Putain|Figure de la Nouvelle Vague, révélée dans Les Mistons de Truffaut.
+NOÉMIE MERLANT|4|2019|Actrice française|Portrait de la jeune fille en feu|Elle est aussi réalisatrice, notamment des Femmes au balcon.
+LIV ULLMANN|4|1966|Actrice norvégienne|Persona|Muse d'Ingmar Bergman.
+HANNA SCHYGULLA|4|1979|Actrice allemande|Le Mariage de Maria Braun|Actrice fétiche de Rainer Werner Fassbinder.
+GIULIETTA MASINA|4|1954|Actrice italienne|La strada|Épouse et muse de Federico Fellini.
+ANNA MAGNANI|4|1945|Actrice italienne|Rome, ville ouverte|Oscar de la meilleure actrice pour La Rose tatouée.
+MONICA VITTI|4|1960|Actrice italienne|L'Avventura|Muse de Michelangelo Antonioni.
+LOUISE BROOKS|4|1929|Actrice américaine|Loulou|Sa coupe au carré est devenue iconique.
+STÉPHANE AUDRAN|4|1987|Actrice française|Le Festin de Babette|Muse et épouse de Claude Chabrol.
+BULLE OGIER|4|1972|Actrice française|Le Charme discret de la bourgeoisie|Figure du cinéma de Jacques Rivette.
+ÉLODIE BOUCHEZ|4|1998|Actrice française|La Vie rêvée des anges|Prix d'interprétation à Cannes, partagé avec Natacha Régnier.
+SARA FORESTIER|4|2004|Actrice française|L'Esquive|César de la meilleure actrice pour Le Nom des gens.
+CARMEN MAURA|4|1988|Actrice espagnole|Femmes au bord de la crise de nerfs|Muse des débuts de Pedro Almodóvar.
+JEON DO-YEON|4|2007|Actrice sud-coréenne|Secret Sunshine|Prix d'interprétation à Cannes pour Secret Sunshine.

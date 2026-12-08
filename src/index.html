@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="CinéWordle">
+<meta name="application-name" content="CinéWordle">
+<meta name="theme-color" content="#0b0507">
+<meta name="color-scheme" content="dark">
+<meta name="format-detection" content="telephone=no">
+<meta name="description" content="CinéWordle : le Wordle du cinéma. Devinez films, acteurs, actrices et cinéastes, lettre par lettre.">
+<title>CinéWordle</title>
+<link rel="apple-touch-icon" href="__ICON__">
+<link rel="icon" type="image/png" href="__ICON__">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Limelight&family=Oswald:wght@500;600;700&display=swap">
+<style>
+/*__CSS__*/
+</style>
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ ACCUEIL ============ -->
+  <section id="screen-home" class="screen active" aria-label="Accueil">
+    <div class="curtain curtain-l" aria-hidden="true"></div>
+    <div class="curtain curtain-r" aria-hidden="true"></div>
+    <div class="valance" aria-hidden="true"></div>
+    <div class="home-inner">
+      <div class="marquee">
+        <div class="bulbs" aria-hidden="true"></div>
+        <p class="pre-title">★ Ce soir à l'affiche ★</p>
+        <h1 class="logo" aria-label="CinéWordle">CINÉ<span>WORDLE</span></h1>
+        <p class="tagline">Films · Acteurs · Actrices · Cinéastes</p>
+      </div>
+
+      <div class="levels" role="radiogroup" aria-label="Niveau de difficulté">
+        <button class="level-btn" role="radio" data-level="facile"><b>Facile</b><small>7 essais · 2 indices offerts</small></button>
+        <button class="level-btn" role="radio" data-level="moyen"><b>Moyen</b><small>6 essais · 1 indice offert</small></button>
+        <button class="level-btn" role="radio" data-level="difficile"><b>Difficile</b><small>5 essais · indice = 1 essai</small></button>
+        <button class="level-btn" role="radio" data-level="expert"><b>Expert</b><small>5 essais · strict · sans aide</small></button>
+      </div>
+
+      <div class="home-actions">
+        <button id="btn-resume" class="btn btn-ghost" hidden>▶ Reprendre la partie</button>
+        <button id="btn-play" class="btn btn-gold">🎬 Jouer</button>
+      </div>
+
+      <nav class="home-nav" aria-label="Menu">
+        <button class="nav-btn" data-open="stats"><span aria-hidden="true">📊</span>Stats</button>
+        <button class="nav-btn" data-open="rules"><span aria-hidden="true">📜</span>Règles</button>
+        <button class="nav-btn" data-open="settings"><span aria-hidden="true">⚙️</span>Réglages</button>
+      </nav>
+    </div>
+  </section>
+
+  <!-- ============ JEU ============ -->
+  <section id="screen-game" class="screen" aria-label="Partie en cours">
+    <header class="topbar">
+      <button id="btn-back" class="icon-btn" aria-label="Retour à l'accueil">‹</button>
+      <div class="cat-wrap">
+        <div id="cat-label" class="cat-label">🎬 Film</div>
+        <div id="game-meta" class="game-meta"></div>
+      </div>
+      <button id="btn-hint" class="icon-btn" aria-label="Indice"><span aria-hidden="true">💡</span><span id="hint-badge" class="badge" hidden></span></button>
+      <button class="icon-btn" data-open="stats" aria-label="Statistiques"><span aria-hidden="true">📊</span></button>
+    </header>
+    <div id="hints" class="hints" aria-live="polite"></div>
+    <main id="board-wrap" class="board-wrap">
+      <div id="board" class="board" role="grid" aria-label="Grille de jeu"></div>
+    </main>
+    <div id="keyboard" class="keyboard" role="group" aria-label="Clavier"></div>
+  </section>
+
+  <!-- ============ RÈGLES ============ -->
+  <section id="screen-rules" class="screen panel" aria-label="Règles" hidden>
+    <header class="panel-head">
+      <button class="icon-btn" data-close aria-label="Fermer">‹</button>
+      <h2>Règles du jeu</h2><span class="spacer"></span>
+    </header>
+    <div class="panel-body">
+      <p class="lead">Devinez le <b>titre d'un film</b> ou le <b>nom d'un acteur, d'une actrice ou d'un·e cinéaste</b>. La catégorie est toujours affichée au-dessus de la grille.</p>
+      <p>Tapez un essai de la bonne longueur puis validez. Chaque case change de couleur :</p>
+      <div class="example" id="ex-1"></div>
+      <ul class="legend">
+        <li><span class="dot correct"></span><b>P</b> est dans le nom, à la bonne place.</li>
+        <li><span class="dot present"></span><b>R</b> est dans le nom, mais ailleurs.</li>
+        <li><span class="dot absent"></span><b>I</b>, <b>T</b>… ne sont pas dans le nom.</li>
+      </ul>
+      <h3>Espaces, tirets &amp; chiffres</h3>
+      <p>Ils sont déjà placés et ne se devinent pas : le curseur passe par-dessus. Les accents sont ignorés (É = E).</p>
+      <div class="example" id="ex-2"></div>
+      <h3>Lettres en double</h3>
+      <p>Une lettre n'est colorée qu'autant de fois qu'elle apparaît dans la réponse. Pour <b>ANNA</b>, l'essai <b>NANA</b> donne :</p>
+      <div class="example" id="ex-3"></div>
+      <h3>Indices 💡</h3>
+      <p>Dans l'ordre : l'année (ou la décennie phare), le genre ou la nationalité, le réalisateur ou un film associé, puis des lettres révélées. Au-delà des indices offerts, chaque indice coûte un essai.</p>
+      <h3>Niveaux</h3>
+      <table class="lvl-table">
+        <tr><th>Facile</th><td>7 essais · noms très connus · 12 lettres max · 2 indices offerts</td></tr>
+        <tr><th>Moyen</th><td>6 essais · noms connus · 16 lettres max · 1 indice offert</td></tr>
+        <tr><th>Difficile</th><td>5 essais · pour cinéphiles · 20 lettres max · chaque indice coûte un essai</td></tr>
+        <tr><th>Expert</th><td>5 essais · mode Strict · aucun indice · le clavier ne montre plus les jaunes</td></tr>
+      </table>
+      <p class="small">Mode <b>Strict</b> : l'essai doit être un nom de la base, dans la même catégorie.</p>
+    </div>
+  </section>
+
+  <!-- ============ RÉGLAGES ============ -->
+  <section id="screen-settings" class="screen panel" aria-label="Réglages" hidden>
+    <header class="panel-head">
+      <button class="icon-btn" data-close aria-label="Fermer">‹</button>
+      <h2>Réglages</h2><span class="spacer"></span>
+    </header>
+    <div class="panel-body">
+      <h3>Catégories</h3>
+      <div class="checks" id="cat-checks">
+        <label class="check"><input type="checkbox" data-cat="film"><span>🎬 Films</span></label>
+        <label class="check"><input type="checkbox" data-cat="acteur"><span>🎭 Acteurs</span></label>
+        <label class="check"><input type="checkbox" data-cat="actrice"><span>🎭 Actrices</span></label>
+        <label class="check"><input type="checkbox" data-cat="realisateur"><span>🎥 Réalisateurs</span></label>
+      </div>
+      <p class="small">Au moins une catégorie doit rester cochée. Prend effet à la prochaine partie.</p>
+
+      <h3>Clavier</h3>
+      <div class="seg" role="radiogroup" aria-label="Disposition du clavier">
+        <button role="radio" data-layout="azerty">AZERTY</button>
+        <button role="radio" data-layout="qwerty">QWERTY</button>
+      </div>
+
+      <h3>Jeu</h3>
+      <label class="toggle"><span><b>Mode Strict</b><small>L'essai doit exister dans la base (toujours actif en Expert)</small></span><input type="checkbox" data-set="strict"><i></i></label>
+      <label class="toggle"><span><b>Sons</b><small>Petits sons générés, sans fichier</small></span><input type="checkbox" data-set="sound"><i></i></label>
+      <label class="toggle"><span><b>Animations</b><small>Retournements, secousses, rebonds</small></span><input type="checkbox" data-set="anim"><i></i></label>
+      <label class="toggle"><span><b>Mode daltonien</b><small>Orange et bleu à la place du vert et du jaune</small></span><input type="checkbox" data-set="colorblind"><i></i></label>
+      <p class="small credits">CinéWordle · fonctionne hors ligne · <span id="db-count"></span></p>
+    </div>
+  </section>
+
+  <!-- ============ STATS ============ -->
+  <section id="screen-stats" class="screen panel" aria-label="Statistiques" hidden>
+    <header class="panel-head">
+      <button class="icon-btn" data-close aria-label="Fermer">‹</button>
+      <h2>Statistiques</h2><span class="spacer"></span>
+    </header>
+    <div class="panel-body">
+      <div class="seg seg-4" id="stats-tabs" role="tablist" aria-label="Niveau"></div>
+      <div id="stats-content"></div>
+      <button id="btn-reset" class="btn btn-danger">Remettre les stats à zéro</button>
+    </div>
+  </section>
+</div>
+
+<div id="modal" class="modal" hidden>
+  <div class="modal-card" id="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title"></div>
+</div>
+<div id="toast" class="toast" role="status" aria-live="assertive"></div>
+<div id="sr" class="sr-only" aria-live="polite"></div>
+
+<script>
+const DB = /*__DATA__*/;
+</script>
+<script>
+(function () {
+"use strict";
+/*__JS__*/
+})();
+</script>
+</body>
+</html>
