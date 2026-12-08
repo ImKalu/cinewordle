@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Assemble cinewordle.html : valide la base de données puis injecte CSS, JS,
 données et icône dans le gabarit HTML. Usage : python3 build.py"""
-import base64, glob, io, json, os, re, sys, unicodedata
+import base64, glob, hashlib, io, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "cinewordle.html")
@@ -124,7 +124,7 @@ def main():
     html = open(os.path.join(src, "index.html"), encoding="utf-8").read()
     css = open(os.path.join(src, "style.css"), encoding="utf-8").read()
     js = "\n".join(open(p, encoding="utf-8").read()
-                   for p in sorted(glob.glob(os.path.join(src, "*.js"))))
+                   for p in sorted(glob.glob(os.path.join(src, "[0-9][0-9]-*.js"))))
     data = json.dumps(entries, ensure_ascii=False, separators=(",", ":"))
     data = data.replace("},{", "},\n{")  # une entrée par ligne : lisible et diffable
     icon = make_icon() or ""
@@ -132,11 +132,17 @@ def main():
                .replace("/*__DATA__*/", data)
                .replace("/*__JS__*/", js)
                .replace("__ICON__", icon))
-    open(OUT, "w", encoding="utf-8").write(out)
+    # le jeu, sous deux noms : cinewordle.html (fichier livré) et index.html (adresse courte du site)
+    for name in ("cinewordle.html", "index.html"):
+        open(os.path.join(ROOT, name), "w", encoding="utf-8").write(out)
+    # service worker (facultatif, pour l'ouvrir sans réseau une fois en ligne) : sa version suit le jeu
+    version = hashlib.sha256(out.encode("utf-8")).hexdigest()[:12]
+    sw = open(os.path.join(src, "sw.js"), encoding="utf-8").read().replace("__VERSION__", version)
+    open(os.path.join(ROOT, "sw.js"), "w", encoding="utf-8").write(sw)
     # export JSON séparé pour les tests
     json.dump(entries, open(os.path.join(ROOT, "tests", "db.json"), "w", encoding="utf-8"),
               ensure_ascii=False)
-    print(f"Écrit : {os.path.normpath(OUT)} ({len(out) // 1024} Ko)")
+    print(f"Écrit : {os.path.normpath(OUT)} ({len(out) // 1024} Ko), copie index.html, sw.js (version {version})")
 
 
 if __name__ == "__main__":

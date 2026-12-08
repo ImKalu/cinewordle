@@ -225,6 +225,12 @@ function init() {
   document.addEventListener("click", unlock, { once: true });
   document.addEventListener("gesturestart", ev => ev.preventDefault());
   document.addEventListener("dblclick", ev => ev.preventDefault());
+
+  // Une fois le jeu en ligne (https) : service worker posé à côté pour l'ouvrir sans réseau.
+  // Ouvert en simple fichier, ou si sw.js est absent, rien ne change.
+  if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  }
 }
 
 init();
