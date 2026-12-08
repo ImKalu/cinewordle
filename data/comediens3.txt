@@ -1,4 +1,4 @@
-# cat=actrice
+# cat=comedien
 # NOM|niveau|année du film associé|nationalité|film associé|anecdote
 MARILYN MONROE|1|1959|Actrice américaine|Certains l'aiment chaud|Elle a chanté « Happy Birthday, Mr. President » à John F. Kennedy en 1962.
 AUDREY HEPBURN|1|1961|Actrice britannique née en Belgique|Diamants sur canapé|Elle s'est consacrée à l'UNICEF à la fin de sa vie.

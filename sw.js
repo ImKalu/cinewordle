@@ -1,6 +1,6 @@
 // Service worker de CinéWordle : garde le jeu sur l'appareil pour qu'il s'ouvre sans réseau.
 // Fichier généré par build.py : la version change avec le jeu, ce qui remplace l'ancienne copie.
-const VERSION = "0d69add964f8";
+const VERSION = "2018465f6989";
 const CACHE = "cinewordle-" + VERSION;
 const FONTS = "cinewordle-polices";
 const PAGES = ["./", "./index.html", "./cinewordle.html"];

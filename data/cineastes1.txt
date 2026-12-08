@@ -1,4 +1,4 @@
-# cat=realisateur
+# cat=cineaste
 # NOM|niveau|année du film associé|nationalité|film associé|anecdote
 LUC BESSON|1|1988|Réalisateur français|Le Grand Bleu|Il a imaginé l'univers du Cinquième Élément quand il était adolescent.
 JAMES CAMERON|1|1997|Réalisateur canadien|Titanic|Il a plongé en solitaire au fond de la fosse des Mariannes en 2012.

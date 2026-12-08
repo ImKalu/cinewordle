@@ -1,6 +1,5 @@
 /* ===================== Partie ===================== */
 
-const KNOWN = buildKnown(DB);
 const App = {
   settings: loadSettings(),
   stats: loadStats(),
@@ -12,13 +11,14 @@ const App = {
 };
 if (!LEVELS[App.level]) App.level = "moyen";
 if (!Array.isArray(App.history)) App.history = [];
+// historique enregistré avec les anciennes catégories (acteur:, actrice:, realisateur:)
+App.history = App.history.filter(k => typeof k === "string").map(k => k.replace(/^(\w+):/, (m, c) => migrateCat(c) + ":"));
 
 const activeCats = () => CATS.filter(c => App.settings.cats[c]);
 const answerLetters = () => lettersOf(App.entry.answer);
 const usableRows = g => LEVELS[g.level].tries - g.lostRows;
 const inProgress = () => !!(App.game && App.game.status === "playing");
 const hasProgress = () => inProgress() && (App.game.guesses.length > 0 || App.game.hintsUsed > 0);
-const strictOn = () => LEVELS[App.game.level].strict || App.settings.strict;
 function saveGame() { store.set("game", App.game); }
 
 function findEntry(g) { return DB.find(e => e.cat === g.cat && e.answer === g.answer) || null; }
@@ -124,7 +124,6 @@ async function submit() {
   if (g.current.some(c => !c)) return invalid(r, "Pas assez de lettres");
   const guess = g.current.join("");
   const sol = answerLetters();
-  if (strictOn() && guess !== sol && !KNOWN[g.cat].has(guess)) return invalid(r, "Inconnu au bataillon");
 
   const ev = evaluateGuess(guess, sol);
   g.guesses.push(guess);
@@ -186,17 +185,17 @@ function showEnd() {
   const cat = CAT_INFO[e.cat];
   const n = g.guesses.length;
   const title = won ? (n === 1 ? "Du premier coup !" : "C'est dans la boîte !") : "Coupez !";
-  const sub = won ? `Trouvé en ${n} essai${n > 1 ? "s" : ""}${g.hintsUsed ? ` avec ${g.hintsUsed} indice${g.hintsUsed > 1 ? "s" : ""}` : ""} 🎉` : "La réponse était :";
+  const sub = won ? `Trouvé en ${n} essai${n > 1 ? "s" : ""}${g.hintsUsed ? ` avec ${g.hintsUsed} indice${g.hintsUsed > 1 ? "s" : ""}` : ""}` : "La réponse était :";
   const metaLines = e.cat === "film"
-    ? [`${cat.icon} ${cat.label} · ${e.year}`, `Réalisation : ${e.hint2}`]
-    : [`${cat.icon} ${cat.label} · ${e.hint1}`, `Film associé : ${e.hint2} (${e.year})`];
+    ? [`${cat.label} · ${e.year}`, `Réalisation : ${e.hint2}`]
+    : [`${cat.label} · ${e.hint1}`, `Film associé : ${e.hint2} (${e.year})`];
   const pct = s.played ? Math.round((100 * s.wins) / s.played) : 0;
   openModal(`
     <h2 id="modal-title">${title}</h2>
     <p class="answer-meta">${esc(sub)}</p>
     <div class="answer">${esc(e.answer)}</div>
-    <p class="answer-meta">${metaLines.map(esc).join("<br>")}</p>
-    ${e.trivia ? `<div class="trivia">🎞️ ${esc(e.trivia)}</div>` : ""}
+    <p class="answer-meta">${icon(cat.icon)}${metaLines.map(esc).join("<br>")}</p>
+    ${e.trivia ? `<div class="trivia">${esc(e.trivia)}</div>` : ""}
     <div class="mini-stats" aria-label="Statistiques du niveau ${LEVELS[g.level].name}">
       <div><b>${s.played}</b>Parties</div><div><b>${pct}%</b>Victoires</div><div><b>${s.streak}</b>Série</div><div><b>${s.best}</b>Record</div>
     </div>
@@ -219,7 +218,7 @@ async function shareResult() {
     try { await navigator.share({ text }); return; }
     catch (err) { if (err && err.name === "AbortError") return; }
   }
-  toast((await copyText(text)) ? "Résultat copié dans le presse-papier 📋" : "Impossible de copier le résultat");
+  toast((await copyText(text)) ? "Résultat copié dans le presse-papier" : "Impossible de copier le résultat");
 }
 
 async function copyText(t) {
@@ -255,13 +254,13 @@ async function onHint() {
   if (!g || App.busy || modalOpen()) return;
   if (g.status !== "playing") { toast("La partie est terminée"); return; }
   const L = LEVELS[g.level];
-  if (!L.hints) { invalid(g.guesses.length, "Aucun indice en mode Expert 🎩"); return; }
+  if (!L.hints) { invalid(g.guesses.length, "Aucun indice en mode Expert"); return; }
   const h = nextHint(g, App.entry);
   if (!h) { toast("Plus aucun indice disponible"); return; }
   if (g.hintsUsed >= L.freeHints) {
     const left = usableRows(g) - g.guesses.length;
     if (left < 2) { invalid(g.guesses.length, "Plus assez d'essais pour un indice"); return; }
-    const ok = await confirmUI("Indice payant 💡", `Cet indice coûte un essai : il vous en restera ${left - 1}.`, "Révéler", "Annuler");
+    const ok = await confirmUI("Indice payant",`Cet indice coûte un essai : il vous en restera ${left - 1}.`, "Révéler", "Annuler");
     if (!ok) return;
     g.lostRows++;
   }

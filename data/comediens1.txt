@@ -1,4 +1,4 @@
-# cat=acteur
+# cat=comedien
 # NOM|niveau|année du film associé|nationalité|film associé|anecdote
 BRAD PITT|1|1999|Acteur américain|Fight Club|Oscar du meilleur second rôle pour Once Upon a Time… in Hollywood.
 TOM CRUISE|1|1986|Acteur américain|Top Gun|Il réalise lui-même la plupart de ses cascades dans la saga Mission impossible.

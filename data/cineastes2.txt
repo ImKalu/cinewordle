@@ -1,4 +1,4 @@
-# cat=realisateur
+# cat=cineaste
 JEAN RENOIR|3|1939|Réalisateur français|La Règle du jeu|Il est le fils du peintre Auguste Renoir.
 MARCEL CARNÉ|3|1945|Réalisateur français|Les Enfants du paradis|Ses chefs-d'œuvre ont été écrits avec le poète Jacques Prévert.
 CLAUDE SAUTET|3|1970|Réalisateur français|Les Choses de la vie|Il a souvent dirigé Romy Schneider et Michel Piccoli.

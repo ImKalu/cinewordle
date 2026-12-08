@@ -8,6 +8,28 @@ const SEP_FR = { " ": "espace", "-": "tiret", "'": "apostrophe", "’": "apostro
 
 function esc(s) { return String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c])); }
 
+/* ---------- Icônes monochromes (SVG au trait, couleur du texte) ---------- */
+const ICONS = {
+  film: '<rect x="3" y="3" width="18" height="18" rx="2"/><path d="M7 3v18M17 3v18M3 7.5h4M3 12h4M3 16.5h4M17 7.5h4M17 12h4M17 16.5h4"/>',
+  masque: '<path d="M4 4.5c2.6 1 5.3 1.5 8 1.5s5.4-.5 8-1.5V11c0 5-3.6 9-8 9s-8-4-8-9z"/><path d="M7.8 10.6c.7-.8 1.9-.8 2.6 0M13.6 10.6c.7-.8 1.9-.8 2.6 0M9 14.5c1.7 1.8 4.3 1.8 6 0"/>',
+  camera: '<rect x="2.5" y="10" width="12.5" height="9.5" rx="1.5"/><path d="M15 13.5l6-3.5v9l-6-3.5"/><circle cx="6" cy="6.2" r="2.7"/><circle cx="12" cy="6.2" r="2.7"/>',
+  bulb: '<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2v.1h5v-.1c0-.8.4-1.5 1-2A6 6 0 0 0 12 3z"/>',
+  stats: '<rect x="3.5" y="12" width="4" height="8" rx="1"/><rect x="10" y="4" width="4" height="16" rx="1"/><rect x="16.5" y="8.5" width="4" height="11.5" rx="1"/>',
+  rules: '<circle cx="12" cy="12" r="9"/><path d="M9.6 9.4a2.5 2.5 0 0 1 4.8 1c0 1.7-2.4 2.1-2.4 3.6M12 17.3h.01"/>',
+  settings: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+  play: '<path d="M8 5.5v13l10.5-6.5z" fill="currentColor"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  back: '<path d="M15 5l-7 7 7 7"/>',
+  effacer: '<path d="M21 5H9l-6.5 7L9 19h12a1 1 0 0 0 1-1V6a1 1 0 0 0-1-1z"/><path d="M12.5 9.5l5 5M17.5 9.5l-5 5"/>',
+};
+function icon(name) {
+  return `<svg class="ico ico-${name}" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${ICONS[name] || ""}</svg>`;
+}
+/** Remplace chaque <i data-icon="…"> du gabarit par l'icône correspondante. */
+function fillIcons(root = document) {
+  for (const el of $$("[data-icon]", root)) el.outerHTML = icon(el.dataset.icon);
+}
+
 /* ---------- Toast & annonce VoiceOver ---------- */
 let toastTimer = null;
 function toast(msg, ms = 1700) {
@@ -235,7 +257,7 @@ const Keyboard = {
         const b = document.createElement("button");
         b.type = "button";
         if (k === ">") { b.className = "key wide enter"; b.textContent = "ENTRÉE"; b.dataset.key = "ENTER"; b.setAttribute("aria-label", "Valider l'essai"); }
-        else if (k === "<") { b.className = "key wide back"; b.textContent = "⌫"; b.dataset.key = "BACK"; b.setAttribute("aria-label", "Effacer"); }
+        else if (k === "<") { b.className = "key wide back"; b.innerHTML = icon("effacer"); b.dataset.key = "BACK"; b.setAttribute("aria-label", "Effacer"); }
         else { b.className = "key"; b.textContent = k; b.dataset.key = k; b.setAttribute("aria-label", k); }
         row.appendChild(b);
       }

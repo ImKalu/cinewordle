@@ -1,4 +1,4 @@
-# cat=actrice
+# cat=comedien
 ARLETTY|3|1938|Actrice française|Hôtel du Nord|De son vrai nom Léonie Bathiat.
 MICHÈLE MORGAN|3|1938|Actrice française|Le Quai des brumes|Premier prix d'interprétation féminine du Festival de Cannes, en 1946.
 DANIELLE DARRIEUX|3|1953|Actrice française|Madame de…|Sa carrière au cinéma s'est étendue sur près de 80 ans.

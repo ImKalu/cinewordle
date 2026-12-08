@@ -13,8 +13,8 @@ const store = {
 };
 
 const DEFAULT_SETTINGS = {
-  cats: { film: true, acteur: true, actrice: true, realisateur: true },
-  layout: "azerty", strict: false, sound: true, anim: true, colorblind: false,
+  cats: { film: true, comedien: true, cineaste: true },
+  layout: "azerty", sound: true, anim: true, colorblind: false,
 };
 
 function emptyStats() {
@@ -26,7 +26,14 @@ function emptyStats() {
 function loadSettings() {
   const s = store.get("settings", {});
   const out = Object.assign({}, DEFAULT_SETTINGS, s);
-  out.cats = Object.assign({}, DEFAULT_SETTINGS.cats, s && s.cats);
+  delete out.strict; // ancien mode Strict, retiré
+  // anciennes catégories : Acteurs ou Actrices cochés → Comédiens ; Réalisateurs → Cinéastes
+  const saved = {};
+  for (const [k, v] of Object.entries((s && s.cats) || {})) {
+    const c = migrateCat(k);
+    if (CATS.includes(c)) saved[c] = !!saved[c] || !!v;
+  }
+  out.cats = Object.assign({}, DEFAULT_SETTINGS.cats, saved);
   if (!CATS.some(c => out.cats[c])) out.cats = Object.assign({}, DEFAULT_SETTINGS.cats);
   if (out.layout !== "qwerty") out.layout = "azerty";
   return out;

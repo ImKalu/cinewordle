@@ -102,8 +102,15 @@ console.log("\n6) Tirage sans répétition (50 dernières)");
     history.push(k); history = history.slice(-50);
   }
   check("400 tirages : aucune solution des 50 dernières", repeats === 0, `répétitions = ${repeats}`);
-  const small = C.pickEntry(DB, "facile", ["realisateur"], DB.filter(e => e.cat === "realisateur").map(C.entryKey));
+  const small = C.pickEntry(DB, "facile", ["cineaste"], DB.filter(e => e.cat === "cineaste").map(C.entryKey));
   check("petit vivier épuisé : on tire quand même", !!small);
+  // chaque catégorie a la même chance, même si les comédiens sont deux fois plus nombreux
+  const count = { film: 0, comedien: 0, cineaste: 0 };
+  let seed = 7;
+  const rnd = () => ((seed = (seed * 1103515245 + 12345) % 2147483648) / 2147483648);
+  for (let i = 0; i < 3000; i++) count[C.pickEntry(DB, "difficile", C.CATS, [], rnd).cat]++;
+  const shares = C.CATS.map(c => Math.round((100 * count[c]) / 3000));
+  check("tirage équilibré entre catégories (≈ 1/3 chacune)", shares.every(p => p >= 29 && p <= 38), `film/comédiens/cinéastes = ${shares.join(" / ")} %`);
 }
 
 console.log("\n7) Viviers par niveau et catégorie");
@@ -111,7 +118,7 @@ for (const lvl of C.LEVEL_ORDER) {
   const L = C.LEVELS[lvl];
   const sizes = C.CATS.map(c => C.poolFor(DB, lvl, [c]).length);
   const okLetters = C.poolFor(DB, lvl, C.CATS).every(e => C.lettersOf(e.answer).length <= L.maxLetters && e.level <= L.maxEntry);
-  check(`${L.name} : film/acteur/actrice/réal = ${sizes.join("/")}`, sizes.every(n => n > 0) && okLetters);
+  check(`${L.name} : films/comédiens/cinéastes = ${sizes.join("/")}`, sizes.every(n => n > 0) && okLetters);
 }
 
 console.log("\n8) La grille tient sur un iPhone de 375 px");
@@ -142,6 +149,24 @@ console.log("\n9) Partage sans spoiler");
   const txt = C.shareText(g, e, false);
   check("le texte ne contient pas la réponse", !/PARRAIN/i.test(txt));
   console.log(txt.split("\n").map(l => "      " + l).join("\n"));
+}
+
+console.log("\n10) Catégories fusionnées et textes sans emoji");
+{
+  check("3 catégories : films, comédiens, cinéastes", C.CATS.join(",") === "film,comedien,cineaste");
+  check("toute la base est rangée dans ces 3 catégories", DB.every(e => C.CATS.includes(e.cat)));
+  check("anciennes catégories reprises", C.migrateCat("acteur") === "comedien" && C.migrateCat("actrice") === "comedien" &&
+    C.migrateCat("realisateur") === "cineaste" && C.migrateCat("film") === "film");
+  check("plus de mode Strict dans les niveaux", C.LEVEL_ORDER.every(l => !("strict" in C.LEVELS[l])) && !("buildKnown" in C));
+  const EMOJI = /[☀-➿\u{1F000}-\u{1FAFF}️]/u;
+  const hintTexts = DB.flatMap(e => C.textHints(e).map(h => h.text));
+  check("indices sans emoji", !hintTexts.some(t => EMOJI.test(t)), `${hintTexts.length} indices`);
+  check("libellés de catégorie sans emoji", Object.values(C.CAT_INFO).every(c => !EMOJI.test(c.label + c.plural)));
+  const e = DB.find(x => x.cat === "comedien");
+  const g = { level: "facile", guesses: ["X".repeat(C.lettersOf(e.answer).length)], evals: [C.evaluateGuess("X".repeat(C.lettersOf(e.answer).length), C.lettersOf(e.answer))], status: "lost", hintsUsed: 2, lostRows: 0 };
+  const txt = C.shareText(g, e, false);
+  const outsideGrid = txt.replace(/[🟩🟨⬛🟧🟦]/gu, "");
+  check("partage : seules les cases de couleur restent en emoji", !EMOJI.test(outsideGrid) && txt.includes("Comédien·ne") && txt.includes("2 indices"), txt.split("\n")[0] + " / " + txt.split("\n")[1]);
 }
 
 console.log(`\n${pass} réussis, ${fail} échoués\n`);

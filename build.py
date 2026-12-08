@@ -5,7 +5,7 @@ import base64, glob, hashlib, io, json, os, re, sys, unicodedata
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "cinewordle.html")
-CATS = ("film", "acteur", "actrice", "realisateur")
+CATS = ("film", "comedien", "cineaste")
 
 
 def norm(s):

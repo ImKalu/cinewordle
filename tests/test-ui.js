@@ -52,7 +52,7 @@ async function fits(page) {
   let g = await game(page);
   check("partie lancée", g && g.status === "playing", `${g.cat} · ${g.answer}`);
   const cat = await page.textContent("#cat-label");
-  check("catégorie affichée au-dessus de la grille", /Film|Acteur|Actrice|Réalisateur/.test(cat), cat);
+  check("catégorie affichée au-dessus de la grille, avec son icône", /^(Film|Comédien·ne|Cinéaste)$/.test(cat) && !!(await page.$("#cat-label svg.ico")), cat);
   let f = await fits(page);
   check("grille et clavier dans l'écran", f.ok, `cases ${f.cs}px`);
   // essai incomplet → secousse
@@ -65,7 +65,7 @@ async function fits(page) {
   await page.click('#keyboard [data-key="ENTER"]');
   await sleep(2600);
   g = await game(page);
-  check("essai accepté hors mode Strict", g.guesses.length === 1);
+  check("essai inventé accepté", g.guesses.length === 1);
   const keyQ = await page.getAttribute('#keyboard [data-key="Q"]', "class");
   check("clavier coloré", /absent|present|correct/.test(keyQ), keyQ);
   // indice gratuit
@@ -105,7 +105,7 @@ async function fits(page) {
   await typeWord(page, "QWXZKQWXZKQWXZKQWXZK".slice(0, g.current.length));
   await page.click('#keyboard [data-key="ENTER"]');
   await sleep(2600);
-  // mode Expert : Strict forcé
+  // mode Expert : n'importe quel essai de la bonne longueur, aucun indice
   await page.click("#btn-back");
   await page.click('[data-level="expert"]');
   await page.click("#btn-play");
@@ -116,9 +116,12 @@ async function fits(page) {
   g = await game(page);
   await typeWord(page, "QWXZKQWXZKQWXZKQWXZK".slice(0, g.current.length));
   await page.click('#keyboard [data-key="ENTER"]');
-  await sleep(200);
-  check("Expert : « Inconnu au bataillon »", (await page.textContent("#toast")).includes("Inconnu au bataillon"));
-  await page.screenshot({ path: path.join(OUT, "4-expert-strict.png") });
+  await sleep(2600);
+  check("Expert : essai inventé accepté (plus de mode Strict)", (await game(page)).guesses.length === 1);
+  await page.click("#btn-hint");
+  await sleep(150);
+  check("Expert : pas d'indice", (await page.textContent("#toast")).includes("Aucun indice") && (await page.$$("#hints .chip")).length === 0);
+  await page.screenshot({ path: path.join(OUT, "4-expert.png") });
 
   // réglages : pas de dernière catégorie décochée
   await page.click('#screen-game [data-open="stats"]');
@@ -127,9 +130,12 @@ async function fits(page) {
   await page.click("#screen-stats [data-close]");
   await page.click("#btn-back");
   await page.click('#screen-home [data-open="settings"]');
-  for (const c of ["film", "acteur", "actrice"]) await page.click(`#cat-checks input[data-cat="${c}"]`, { force: true });
-  await page.click('#cat-checks input[data-cat="realisateur"]', { force: true });
-  const still = await page.isChecked('#cat-checks input[data-cat="realisateur"]');
+  const catLabels = await page.$$eval("#cat-checks .check span", (s) => s.map((x) => x.textContent.trim()));
+  check("3 catégories : Films, Comédiens, Cinéastes", catLabels.join(",") === "Films,Comédiens,Cinéastes", catLabels.join(" / "));
+  check("plus de réglage « Mode Strict »", !(await page.$('[data-set="strict"]')) && !(await page.textContent("#screen-settings")).includes("Strict"));
+  for (const c of ["film", "comedien"]) await page.click(`#cat-checks input[data-cat="${c}"]`, { force: true });
+  await page.click('#cat-checks input[data-cat="cineaste"]', { force: true });
+  const still = await page.isChecked('#cat-checks input[data-cat="cineaste"]');
   check("au moins une catégorie obligatoire", still);
   await page.click('[data-layout="qwerty"]');
   await page.screenshot({ path: path.join(OUT, "6-reglages.png") });
@@ -138,12 +144,46 @@ async function fits(page) {
   await sleep(300);
   await page.screenshot({ path: path.join(OUT, "7-regles.png") });
   await page.click("#screen-rules [data-close]");
+  // aucun emoji dans tout ce que l'interface affiche (écrans, panneaux, clavier)
+  const shown = await page.evaluate(() => document.querySelector("#app").textContent + document.querySelector("#modal").textContent);
+  const emo = shown.match(/[☀-➿\u{1F000}-\u{1FAFF}️]/gu) || [];
+  check("aucun emoji dans l'interface", emo.length === 0, emo.join(" "));
+  const icons = await page.$$eval("#app svg.ico", (s) => s.length);
+  check("icônes monochromes en place", icons >= 12 && !(await page.$("[data-icon]")), `${icons} icônes`);
   check("aucune erreur JS ni dialogue natif", errors.length === 0, errors.join(" | "));
   await ctx.close();
 
+  // téléphone déjà utilisé avant la mise à jour : anciens réglages, historique et partie en cours
+  console.log("\n— Mise à jour depuis l'ancienne version —");
+  const m = await newPage(browser, 375, 667);
+  await m.page.evaluate(() => {
+    localStorage.setItem("cinewordle.settings", JSON.stringify({ cats: { film: false, acteur: false, actrice: true, realisateur: false }, strict: true, layout: "azerty", sound: true, anim: true, colorblind: false }));
+    localStorage.setItem("cinewordle.history", JSON.stringify(["acteur:BRADPITT", "realisateur:LUCBESSON", "film:TITANIC"]));
+    localStorage.setItem("cinewordle.game", JSON.stringify({ cat: "actrice", answer: "MARILYN MONROE", level: "facile", guesses: ["MARILYNMONROF"], evals: [[..."ccccccccccccA"].map((c) => (c === "c" ? "correct" : "absent"))], current: new Array(13).fill(""), hintsUsed: 0, hintsShown: [], revealed: [], lostRows: 0, status: "playing", recorded: false }));
+  });
+  await m.page.reload({ waitUntil: "domcontentloaded" });
+  check("partie en cours retrouvée", await m.page.isVisible("#btn-resume"), await m.page.textContent("#btn-resume"));
+  await m.page.click("#btn-resume");
+  await sleep(200);
+  check("… dans la catégorie Comédien·ne", (await m.page.textContent("#cat-label")) === "Comédien·ne");
+  await m.page.click("#btn-back");
+  await m.page.click('#screen-home [data-open="settings"]');
+  const mig = await m.page.$$eval("#cat-checks input", (i) => i.map((x) => `${x.dataset.cat}:${x.checked}`).join(" "));
+  check("réglages repris : Actrices cochée → Comédiens", mig === "film:false comedien:true cineaste:false", mig);
+  await m.page.click("#screen-settings [data-close]");
+  await m.page.click("#btn-play");
+  await m.page.waitForSelector("#modal:not([hidden])");
+  await m.page.click("[data-act=yes]");
+  await sleep(300);
+  const newHist = await m.page.evaluate(() => JSON.parse(localStorage.getItem("cinewordle.history")));
+  check("historique repris (anciennes catégories renommées)", ["comedien:BRADPITT", "cineaste:LUCBESSON", "film:TITANIC"].every((k) => newHist.includes(k)), newHist.slice(0, 3).join(", "));
+  check("nouvelle partie : seulement des comédiens", (await game(m.page)).cat === "comedien");
+  check("pas d'erreur", m.errors.length === 0, m.errors.join(" | "));
+  await m.ctx.close();
+
   // noms longs : on injecte une partie et on vérifie l'affichage
   console.log("\n— Noms longs sur 375 px —");
-  for (const [answer, cat, level] of [["E.T. L'EXTRA-TERRESTRE", "film", "difficile"], ["ARNOLD SCHWARZENEGGER", "acteur", "difficile"],
+  for (const [answer, cat, level] of [["E.T. L'EXTRA-TERRESTRE", "film", "difficile"], ["ARNOLD SCHWARZENEGGER", "comedien", "difficile"],
     ["2001 : L'ODYSSÉE DE L'ESPACE", "film", "difficile"], ["LES TONTONS FLINGUEURS", "film", "expert"], ["INTOUCHABLES", "film", "facile"]]) {
     const p = await newPage(browser, 375, 667);
     const n = answer.toUpperCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^A-Z]/g, "").length;
@@ -170,9 +210,9 @@ async function fits(page) {
   await q.page.screenshot({ path: path.join(OUT, "9-iphone15.png") });
   await q.ctx.close();
 
-  console.log("\n— Petit écran 320 × 568 (iPhone SE 1re gén.), QWERTY, « Réalisateur·rice » —");
+  console.log("\n— Petit écran 320 × 568 (iPhone SE 1re gén.), QWERTY, « Comédien·ne » —");
   const r = await newPage(browser, 320, 568);
-  await r.page.evaluate(() => localStorage.setItem("cinewordle.settings", JSON.stringify({ cats: { film: false, acteur: false, actrice: false, realisateur: true }, layout: "qwerty" })));
+  await r.page.evaluate(() => localStorage.setItem("cinewordle.settings", JSON.stringify({ cats: { film: false, comedien: true, cineaste: false }, layout: "qwerty" })));
   await r.page.reload({ waitUntil: "domcontentloaded" });
   await r.page.click("#btn-play");
   await sleep(300);
@@ -184,10 +224,10 @@ async function fits(page) {
   await r.ctx.close();
 
   console.log("\n— Titre de chaque catégorie sur 375 px —");
-  for (const cat of ["film", "acteur", "actrice", "realisateur"]) {
+  for (const cat of ["film", "comedien", "cineaste"]) {
     const c = await newPage(browser, 375, 667);
     await c.page.evaluate((cat) => {
-      const cats = { film: false, acteur: false, actrice: false, realisateur: false };
+      const cats = { film: false, comedien: false, cineaste: false };
       cats[cat] = true;
       localStorage.setItem("cinewordle.settings", JSON.stringify({ cats }));
     }, cat);

@@ -19,15 +19,15 @@ const UI = {
     resume.hidden = !inProgress();
     if (inProgress()) {
       const g = App.game;
-      resume.textContent = `▶ Reprendre · ${CAT_INFO[g.cat].label} · ${LEVELS[g.level].name}`;
+      resume.innerHTML = icon("play") + esc(`Reprendre · ${CAT_INFO[g.cat].label} · ${LEVELS[g.level].name}`);
     }
-    $("#btn-play").textContent = inProgress() ? "🎬 Nouvelle partie" : "🎬 Jouer";
+    $("#btn-play").innerHTML = inProgress() ? icon("plus") + "Nouvelle partie" : icon("play") + "Jouer";
   },
 
   renderTop() {
     const g = App.game, e = App.entry, L = LEVELS[g.level];
     const cat = CAT_INFO[e.cat];
-    $("#cat-label").textContent = `${cat.icon} ${cat.label}`;
+    $("#cat-label").innerHTML = icon(cat.icon) + esc(cat.label);
     const n = lettersOf(e.answer).length;
     const usable = usableRows(g);
     const tryNo = Math.min(g.guesses.length + (g.status === "playing" ? 1 : 0), usable);
@@ -57,7 +57,7 @@ const UI = {
       const last = animateLast && k === g.hintsShown.length - 1 ? " new" : "";
       if (t.startsWith("letter:")) {
         const i = +t.slice(7);
-        return `<span class="chip${last}">🔤 Lettre ${i + 1} : ${sol[i]}</span>`;
+        return `<span class="chip${last}">Lettre ${i + 1} : ${sol[i]}</span>`;
       }
       return `<span class="chip${last}">${esc(texts[t] || "")}</span>`;
     }).join("");
@@ -84,7 +84,7 @@ const UI = {
       const hl = s.lastGuesses === i + 1 ? " hl" : "";
       html += `<div class="histo-row" role="listitem" aria-label="${i + 1} essai${i ? "s" : ""} : ${v} victoire${v > 1 ? "s" : ""}"><span>${i + 1}</span><div class="histo-bar${hl}" style="width:${w}%">${v}</div></div>`;
     });
-    html += `<div class="histo-row lost" role="listitem" aria-label="Défaites : ${lost}"><span>✗</span><div class="histo-bar" style="width:${Math.round(8 + (92 * lost) / max)}%">${lost}</div></div></div>`;
+    html += `<div class="histo-row lost" role="listitem" aria-label="Défaites : ${lost}"><span>×</span><div class="histo-bar" style="width:${Math.round(8 + (92 * lost) / max)}%">${lost}</div></div></div>`;
     $("#stats-content").innerHTML = html;
   },
 
@@ -131,15 +131,17 @@ function onResize() {
 
 /* ---------- Démarrage ---------- */
 function init() {
+  fillIcons();
   Sound.setEnabled(() => App.settings.sound);
   UI.applyBodyClasses();
   setAppHeight();
   window.addEventListener("resize", onResize);
   window.addEventListener("orientationchange", onResize);
 
-  // partie en cours à restaurer
+  // partie en cours à restaurer (enregistrée peut-être avec une ancienne catégorie)
   const saved = store.get("game", null);
   if (saved && saved.status === "playing" && LEVELS[saved.level]) {
+    saved.cat = migrateCat(saved.cat);
     const e = findEntry(saved);
     if (e && validGame(saved, e)) { App.game = saved; App.entry = e; }
   }
@@ -198,7 +200,6 @@ function init() {
     saveSettings();
     UI.applyBodyClasses();
     if (cb.dataset.set === "sound" && cb.checked) { Sound.unlock(); Sound.key(); }
-    if (cb.dataset.set === "strict" && App.game && App.game.level === "expert") toast("Le mode Strict reste actif en Expert");
   });
 
   // modale : clic sur le fond = annuler (sauf résultats)

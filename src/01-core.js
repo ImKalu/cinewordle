@@ -2,18 +2,20 @@
 /* Ce fichier ne touche pas au DOM : il est aussi chargé tel quel par les tests Node. */
 
 const CAT_INFO = {
-  film:        { icon: "🎬", label: "Film" },
-  acteur:      { icon: "🎭", label: "Acteur" },
-  actrice:     { icon: "🎭", label: "Actrice" },
-  realisateur: { icon: "🎥", label: "Réalisateur·rice" },
+  film:     { icon: "film",   label: "Film",        plural: "Films" },
+  comedien: { icon: "masque", label: "Comédien·ne", plural: "Comédiens" },
+  cineaste: { icon: "camera", label: "Cinéaste",    plural: "Cinéastes" },
 };
 const CATS = Object.keys(CAT_INFO);
+/** Anciennes catégories, encore présentes dans les réglages, l'historique ou une partie enregistrés. */
+const OLD_CATS = { acteur: "comedien", actrice: "comedien", realisateur: "cineaste" };
+function migrateCat(c) { return OLD_CATS[c] || c; }
 
 const LEVELS = {
-  facile:    { id: "facile",    name: "Facile",    tries: 7, maxLetters: 12, maxEntry: 1, freeHints: 2, hints: true,  strict: false, yellowKeys: true },
-  moyen:     { id: "moyen",     name: "Moyen",     tries: 6, maxLetters: 16, maxEntry: 2, freeHints: 1, hints: true,  strict: false, yellowKeys: true },
-  difficile: { id: "difficile", name: "Difficile", tries: 5, maxLetters: 20, maxEntry: 3, freeHints: 0, hints: true,  strict: false, yellowKeys: true },
-  expert:    { id: "expert",    name: "Expert",    tries: 5, maxLetters: 20, maxEntry: 4, freeHints: 0, hints: false, strict: true,  yellowKeys: false },
+  facile:    { id: "facile",    name: "Facile",    tries: 7, maxLetters: 12, maxEntry: 1, freeHints: 2, hints: true,  yellowKeys: true },
+  moyen:     { id: "moyen",     name: "Moyen",     tries: 6, maxLetters: 16, maxEntry: 2, freeHints: 1, hints: true,  yellowKeys: true },
+  difficile: { id: "difficile", name: "Difficile", tries: 5, maxLetters: 20, maxEntry: 3, freeHints: 0, hints: true,  yellowKeys: true },
+  expert:    { id: "expert",    name: "Expert",    tries: 5, maxLetters: 20, maxEntry: 4, freeHints: 0, hints: false, yellowKeys: false },
 };
 const LEVEL_ORDER = ["facile", "moyen", "difficile", "expert"];
 const HISTORY_SIZE = 50;
@@ -171,7 +173,10 @@ function poolFor(db, levelId, cats) {
   return db.filter(e => cats.includes(e.cat) && e.level <= L.maxEntry && lettersOf(e.answer).length <= L.maxLetters);
 }
 
-/** Tire une entrée au hasard en évitant les 50 dernières solutions jouées. */
+/**
+ * Tire une entrée au hasard en évitant les 50 dernières solutions jouées.
+ * Chaque catégorie cochée a la même chance d'être tirée, quel que soit son nombre de noms.
+ */
 function pickEntry(db, levelId, cats, history, rnd = Math.random) {
   const pool = poolFor(db, levelId, cats);
   if (!pool.length) return null;
@@ -186,15 +191,11 @@ function pickEntry(db, levelId, cats, history, rnd = Math.random) {
     }
     cand = [oldest];
   }
-  return cand[Math.floor(rnd() * cand.length)];
-}
-
-/** Index des noms connus par catégorie (mode Strict). */
-function buildKnown(db) {
-  const known = {};
-  for (const c of CATS) known[c] = new Set();
-  for (const e of db) known[e.cat].add(lettersOf(e.answer));
-  return known;
+  const byCat = {};
+  for (const e of cand) (byCat[e.cat] = byCat[e.cat] || []).push(e);
+  const present = CATS.filter(c => byCat[c]);
+  const list = byCat[present[Math.floor(rnd() * present.length)]];
+  return list[Math.floor(rnd() * list.length)];
 }
 
 /* ---------- Indices ---------- */
@@ -204,13 +205,13 @@ function decadeOf(y) { return Math.floor(y / 10) * 10; }
 function textHints(e) {
   const out = [];
   const person = e.cat !== "film";
-  if (e.year) out.push({ type: "year", text: person ? `📅 Décennie phare : années ${decadeOf(e.year)}` : `📅 Sortie : ${e.year}` });
-  if (e.hint1) out.push({ type: "hint1", text: person ? `🌍 ${e.hint1}` : `🎞️ ${e.hint1}` });
-  if (e.hint2) out.push({ type: "hint2", text: person ? `🎞️ Film associé : ${e.hint2}${e.year ? " (" + e.year + ")" : ""}` : `🎬 Réalisation : ${e.hint2}` });
+  if (e.year) out.push({ type: "year", text: person ? `Décennie phare : années ${decadeOf(e.year)}` : `Sortie : ${e.year}` });
+  if (e.hint1) out.push({ type: "hint1", text: e.hint1 });
+  if (e.hint2) out.push({ type: "hint2", text: person ? `Film associé : ${e.hint2}${e.year ? " (" + e.year + ")" : ""}` : `Réalisation : ${e.hint2}` });
   return out;
 }
 
-/* ---------- Partage ---------- */
+/* ---------- Partage (seules les cases de couleur restent en emoji : c'est la grille partagée) ---------- */
 function shareText(game, entry, colorblind) {
   const L = LEVELS[game.level];
   const cat = CAT_INFO[entry.cat];
@@ -225,11 +226,11 @@ function shareText(game, entry, colorblind) {
     }
     return s.replace(/ +/g, " ").trim();
   });
-  const hints = game.hintsUsed ? ` · 💡${game.hintsUsed}` : "";
-  return `CinéWordle ${cat.icon} ${cat.label} · ${L.name}\n${score}/${L.tries - game.lostRows}${hints}\n\n${lines.join("\n")}`;
+  const hints = game.hintsUsed ? ` · ${game.hintsUsed} indice${game.hintsUsed > 1 ? "s" : ""}` : "";
+  return `CinéWordle · ${cat.label} · ${L.name}\n${score}/${L.tries - game.lostRows}${hints}\n\n${lines.join("\n")}`;
 }
 
 if (typeof module !== "undefined" && module.exports) {
-  module.exports = { CAT_INFO, CATS, LEVELS, LEVEL_ORDER, HISTORY_SIZE, normalize, lettersOf, parseAnswer, evaluateGuess,
-    mergeKeyState, keyStates, wordsOf, splitIntoLines, computeLayout, entryKey, poolFor, pickEntry, buildKnown, textHints, shareText };
+  module.exports = { CAT_INFO, CATS, OLD_CATS, migrateCat, LEVELS, LEVEL_ORDER, HISTORY_SIZE, normalize, lettersOf, parseAnswer, evaluateGuess,
+    mergeKeyState, keyStates, wordsOf, splitIntoLines, computeLayout, entryKey, poolFor, pickEntry, textHints, shareText };
 }

@@ -1,6 +1,6 @@
 # CINÉWORDLE
 
-Jeu de devinettes cinéma inspiré de Wordle : films, acteurs, actrices et cinéastes.
+Jeu de devinettes cinéma inspiré de Wordle : films, comédiens et cinéastes.
 
 **Jouer :** https://imkalu.github.io/cinewordle/ (GitHub Pages, branche `main`, racine).
 

@@ -1,4 +1,4 @@
-# cat=acteur
+# cat=comedien
 LINO VENTURA|2|1963|Acteur italien|Les Tontons flingueurs|Ancien lutteur professionnel devenu star du cinéma français.
 YVES MONTAND|2|1953|Acteur et chanteur français|Le Salaire de la peur|Né en Italie, il a partagé la vie de Simone Signoret.
 PHILIPPE NOIRET|2|1988|Acteur français|Cinema Paradiso|César du meilleur acteur pour Le Vieux Fusil.
