@@ -122,6 +122,7 @@ button:focus-visible, input:focus-visible + i, input:focus-visible + span { outl
 .cat-label { font-family: var(--tile-font); font-weight: 600; font-size: 1.15rem; letter-spacing: .08em; text-transform: uppercase; color: var(--gold);
   white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .game-meta { font-size: .7rem; color: var(--muted); letter-spacing: .04em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+@media (max-width: 390px) { .cat-label { font-size: 1rem; letter-spacing: .04em; } }
 @media (max-width: 350px) { .cat-label { font-size: .86rem; letter-spacing: 0; } .game-meta { letter-spacing: 0; } }
 .hints { flex: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 5px; padding: 6px 0 0; max-height: 76px; overflow-y: auto; position: relative; z-index: 2; }
 .hints:empty { padding: 0; }

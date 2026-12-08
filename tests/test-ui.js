@@ -183,6 +183,22 @@ async function fits(page) {
   check("pas d'erreur", r.errors.length === 0, r.errors.join(" | "));
   await r.ctx.close();
 
+  console.log("\n— Titre de chaque catégorie sur 375 px —");
+  for (const cat of ["film", "acteur", "actrice", "realisateur"]) {
+    const c = await newPage(browser, 375, 667);
+    await c.page.evaluate((cat) => {
+      const cats = { film: false, acteur: false, actrice: false, realisateur: false };
+      cats[cat] = true;
+      localStorage.setItem("cinewordle.settings", JSON.stringify({ cats }));
+    }, cat);
+    await c.page.reload({ waitUntil: "domcontentloaded" });
+    await c.page.click("#btn-play");
+    await sleep(200);
+    const f5 = await fits(c.page);
+    check(`« ${await c.page.textContent("#cat-label")} » entier, grille et clavier dans l'écran`, f5.ok, `cases ${f5.cs}px`);
+    await c.ctx.close();
+  }
+
   await browser.close();
   console.log(`\n${pass} réussis, ${fail} échoués\n`);
   process.exit(fail ? 1 : 0);
